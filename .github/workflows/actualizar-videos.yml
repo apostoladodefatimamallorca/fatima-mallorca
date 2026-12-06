@@ -2,7 +2,7 @@ name: Actualizar vídeos publicados
 
 on:
   schedule:
-    - cron: "17 5,11,17 * * *"   # tres veces al día (hora UTC)
+    - cron: "0 5 * * *"   # tres veces al día (hora UTC)
   workflow_dispatch:               # botón para ejecutarlo a mano
 
 permissions:
@@ -22,6 +22,7 @@ jobs:
               "PLOdF8J944yMw": "Para entender la fe",
               "PLGD6A4_hKdZY": "Caminando con María",
               "PLQjylT_yuBHM": "María, Madre de América",
+              "PLEmNcv4nXMOQ": "Fe sin filtros",
           }
           NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
           ARCHIVO = "videos-latest.json"
