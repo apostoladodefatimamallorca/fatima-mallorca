@@ -2133,6 +2133,45 @@ footer .sig-txt, footer .sig-txt [data-em]{font-size:1rem !important;line-height
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:optimizeLegibility;}
 </style>
+
+<style id="menu2-css">
+
+/* ===== MÁS CONTRASTE EN CABECERA, BARRA Y MENÚ ===== */
+header .site-title{color:#f6dc8f !important;text-shadow:0 2px 8px rgba(0,0,0,.85) !important}
+header .site-subtitle{color:#fff !important;opacity:1 !important;text-shadow:0 1px 6px rgba(0,0,0,.85) !important}
+header nav ul#main-nav.m2>li>a.m2-top{font-size:.8rem;font-weight:700;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.ra-barra{font-size:1.15rem !important;font-weight:600 !important;color:#fff !important}
+.ra-barra b{color:#f6dc8f !important}
+.ra-barra .ra-flecha{color:#f0d78c !important;font-weight:700}
+.ra-meta{color:#e8c96a !important;font-weight:700 !important;font-size:.68rem !important}
+.ra-sub{color:#f6dc8f !important;font-weight:600 !important}
+.ra-ext{color:#fff !important;font-weight:500 !important;font-size:1.22rem !important}
+/* ===== MENÚ AGRUPADO (6 apartados) ===== */
+header nav ul#main-nav.m2{display:flex;flex-wrap:nowrap;gap:4px;align-items:center;justify-content:flex-end;margin:0;padding:0}
+header nav ul#main-nav.m2>li{position:relative;list-style:none}
+header nav ul#main-nav.m2>li>a.m2-top{display:flex;align-items:center;gap:6px;padding:10px 14px;font-family:'Cinzel',serif;font-size:.74rem;letter-spacing:.12em;color:#fff;text-transform:uppercase;text-decoration:none;border-radius:3px;white-space:nowrap}
+header nav ul#main-nav.m2>li>a.m2-top:hover,header nav ul#main-nav.m2>li.m2-act>a.m2-top{color:#e0bf63;background:rgba(201,168,76,.14)}
+header nav ul#main-nav.m2 .m2-car{display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.8}
+header nav ul#main-nav.m2 ul.m2-sub{display:none;position:absolute;top:100%;left:0;min-width:250px;background:#3a0810;border:1px solid rgba(201,168,76,.45);border-top:2px solid #c9a84c;box-shadow:0 12px 30px rgba(0,0,0,.45);padding:6px 0;margin:0;z-index:100000;flex-direction:column}
+header nav ul#main-nav.m2>li:last-child ul.m2-sub,header nav ul#main-nav.m2>li:nth-last-child(2) ul.m2-sub{left:auto;right:0}
+@media (min-width:1025px){header nav ul#main-nav.m2>li.m2-has:hover>ul.m2-sub,header nav ul#main-nav.m2>li.m2-has:focus-within>ul.m2-sub{display:flex}}
+header nav ul#main-nav.m2 ul.m2-sub li{list-style:none;width:100%}
+header nav ul#main-nav.m2 ul.m2-sub a{display:block;padding:11px 20px;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.08rem;letter-spacing:.01em;text-transform:none;color:#f5f0e8;text-decoration:none;white-space:nowrap;border:0}
+header nav ul#main-nav.m2 ul.m2-sub a:hover{background:rgba(201,168,76,.16);color:#e0bf63}
+@media (max-width:1024px){
+  header nav ul#main-nav.m2{display:none !important;flex-direction:column !important;align-items:stretch !important;padding:6px 0 14px !important;max-height:calc(100vh - 80px);overflow-y:auto !important}
+  header nav #nav-check:checked ~ ul#main-nav.m2{display:flex !important}
+  header nav ul#main-nav.m2>li{width:100% !important;border-bottom:1px solid rgba(201,168,76,.2) !important}
+  header nav ul#main-nav.m2>li>a.m2-top{justify-content:space-between !important;padding:16px 24px !important;font-size:.85rem !important;letter-spacing:.12em !important;color:#f5f0e8 !important;background:none !important}
+  header nav ul#main-nav.m2>li.m2-act>a.m2-top{color:#e0bf63 !important}
+  header nav ul#main-nav.m2 .m2-car{float:right;margin-top:4px;width:9px;height:9px;transition:transform .2s}
+  header nav ul#main-nav.m2>li.m2-open .m2-car{transform:rotate(-135deg) translateY(-2px)}
+  header nav ul#main-nav.m2 ul.m2-sub{position:static !important;display:none !important;box-shadow:none !important;border:0 !important;border-left:2px solid #c9a84c !important;margin:0 0 12px 24px !important;padding:0 !important;background:rgba(0,0,0,.18) !important;min-width:0 !important}
+  header nav ul#main-nav.m2>li.m2-open>ul.m2-sub{display:flex !important}
+  header nav ul#main-nav.m2 ul.m2-sub li{border:0 !important}
+  header nav ul#main-nav.m2 ul.m2-sub a{padding:12px 18px !important;font-family:'Cormorant Garamond',Georgia,serif !important;font-size:1.15rem !important;text-transform:none !important;letter-spacing:0 !important;border:0 !important;white-space:normal !important}
+}
+</style>
 </head>
 <body>
 
@@ -2154,25 +2193,49 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
         <span style="display:block;width:26px;height:2px;background:#c9a84c;border-radius:2px;pointer-events:none;"></span>
         <span style="display:block;width:26px;height:2px;background:#c9a84c;border-radius:2px;pointer-events:none;"></span>
       </label>
-      <ul id="main-nav">
-        <li><a href="index.html#bienvenida">Bienvenida</a></li>
-        <li><a href="cursos.html">Cursos</a></li>
-        <li><a href="reflexiones.html">Reflexiones</a></li>
-        <li><a href="hemeroteca.html">Hemeroteca</a></li>
-        <li><a href="videos.html">Vídeos</a></li>
-        <li><a href="intenciones.html">Intenciones</a></li>
-        <li><a href="noticias.html">Noticias</a></li>
-        <li><a href="organigrama.html">Organigrama</a></li>
-        <li><a href="index.html#apostolado">Apostolado</a></li>
-        <li><a href="index.html#historia">Historia</a></li>
-        <li><a href="index.html#mensaje">Mensaje</a></li>
-        <li><a href="index.html#directo">En Directo</a></li>
-        <li><a href="index.html#formacion">Formación</a></li>
-        <li><a href="canciones.html">Canciones</a></li>
-        <li><a href="rosario-aurora.html">Rosario Aurora</a></li>
-        <li><a href="index.html#unete">Únete</a></li>
-        <li><a href="enlaces.html">Enlaces</a></li>
-      </ul>
+      <ul id="main-nav" class="m2">
+  <li class="m2-has"><a href="reflexiones.html" class="m2-top">Reflexiones<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="reflexiones.html">Reflexión del mes</a></li>
+      <li><a href="hemeroteca.html">Hemeroteca</a></li>
+    </ul>
+  </li>
+  <li class=""><a href="videos.html" class="m2-top">Vídeos</a></li>
+  <li class="m2-has"><a href="cursos.html" class="m2-top">Cursos<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="cursos.html">Cursos de consagración</a></li>
+      <li><a href="formacion.html">Formación online</a></li>
+    </ul>
+  </li>
+  <li class="m2-has"><a href="index.html#proximas-actividades" class="m2-top">Oración<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="index.html#proximas-actividades">Próximas actividades</a></li>
+      <li><a href="intenciones.html">Intenciones para la Hora Santa</a></li>
+      <li><a href="rosario-aurora.html">Rosario de la Aurora</a></li>
+      <li><a href="canciones.html">Canciones</a></li>
+      <li><a href="fatima.html#directo">Capilla de Fátima en directo</a></li>
+    </ul>
+  </li>
+  <li class="m2-has"><a href="fatima.html" class="m2-top">Fátima<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="fatima.html#historia">Historia de Fátima</a></li>
+      <li><a href="fatima.html#mensaje">El Mensaje de Fátima</a></li>
+      <li><a href="fatima.html#directo">Capilla en directo</a></li>
+    </ul>
+  </li>
+  <li class="m2-has m2-act"><a href="nosotros.html" class="m2-top">Nosotros<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="nosotros.html#bienvenida">Carta de bienvenida</a></li>
+      <li><a href="nosotros.html#apostolado">Qué es el Apostolado</a></li>
+      <li><a href="organigrama.html">Organigrama</a></li>
+      <li><a href="noticias.html">Noticias</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="lazos-amor-mariano.html">Lazos de Amor Mariano</a></li>
+      <li><a href="enlaces.html">Enlaces</a></li>
+      <li><a href="nosotros.html#unete">Únete</a></li>
+    </ul>
+  </li>
+</ul>
     </nav>
   </div>
 </header>
@@ -2254,7 +2317,7 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
       <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.8;color:#1c0d06;margin:0 0 20px;">
         Si deseas conocer mas sobre Lazos de Amor Mariano o su carisma evangelizador, ponte en contacto con nosotros.
       </p>
-      <a href="index.html#unete" style="display:inline-block;background:#6B1A2A;color:#f5f0e8;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;padding:13px 28px;text-decoration:none;font-weight:600;transition:background 0.3s;">
+      <a href="nosotros.html#unete" style="display:inline-block;background:#6B1A2A;color:#f5f0e8;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;padding:13px 28px;text-decoration:none;font-weight:600;transition:background 0.3s;">
         Contactar &rarr;
       </a>
     </div>
@@ -2312,18 +2375,14 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
           <div style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:16px;">Secciones</div>
           <div style="display:flex;flex-direction:column;gap:10px;">
             <a href="index.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Inicio</a>
-            <a href="index.html#bienvenida" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Bienvenida</a>
-            <a href="cursos.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Cursos</a>
             <a href="reflexiones.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Reflexiones</a>
             <a href="hemeroteca.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Hemeroteca</a>
             <a href="videos.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Vídeos</a>
-            <a href="intenciones.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Intenciones</a>
-            <a href="index.html#organigrama" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Organigrama</a>
-            <a href="galeria.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Galería</a>
-            <a href="canciones.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Canciones</a>
-            <a href="index.html#unete" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Únete</a>
-            <a href="rosario-aurora.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Rosario de la Aurora</a>
-            <a href="lazos-amor-mariano.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Lazos de Amor Mariano</a>
+            <a href="cursos.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Cursos</a>
+            <a href="index.html#proximas-actividades" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Oración</a>
+            <a href="fatima.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Fátima</a>
+            <a href="nosotros.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Nosotros</a>
+            <a href="nosotros.html#unete" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Únete</a>
           </div>
         </div>
 
@@ -2538,4 +2597,23 @@ document.addEventListener('click', function(e) {
 
 <script src="reflexion-actual.js" defer></script>
 <script src="web.js" defer></script>
+
+<script>
+/* Menú agrupado: en móvil, tocar un apartado abre sus opciones */
+(function(){
+  var mq=window.matchMedia('(max-width:1024px)');
+  document.querySelectorAll('#main-nav.m2 > li.m2-has > a.m2-top').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(!mq.matches) return;
+      e.preventDefault();
+      var li=a.parentNode, abierto=li.classList.contains('m2-open');
+      document.querySelectorAll('#main-nav.m2 > li.m2-open').forEach(function(x){x.classList.remove('m2-open');});
+      if(!abierto) li.classList.add('m2-open');
+    });
+  });
+  document.querySelectorAll('#main-nav.m2 ul.m2-sub a').forEach(function(a){
+    a.addEventListener('click',function(){var c=document.getElementById('nav-check'); if(c) c.checked=false;});
+  });
+})();
+</script>
 </body></html>

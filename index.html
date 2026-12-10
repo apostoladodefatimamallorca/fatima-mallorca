@@ -81,7 +81,7 @@
     {"@type": "ListItem", "position": 3, "name": "Galería", "item": "https://fatima-mallorca.es/galeria.html"},
     {"@type": "ListItem", "position": 4, "name": "Noticias", "item": "https://fatima-mallorca.es/noticias.html"},
     {"@type": "ListItem", "position": 5, "name": "Rosario de la Aurora", "item": "https://fatima-mallorca.es/rosario-aurora.html"},
-    {"@type": "ListItem", "position": 6, "name": "Únete", "item": "https://fatima-mallorca.es/index.html#unete"}
+    {"@type": "ListItem", "position": 6, "name": "Únete", "item": "https://fatima-mallorca.es/nosotros.html#unete"}
   ]
 }
 </script>
@@ -2240,6 +2240,120 @@ footer .sig-txt, footer .sig-txt [data-em]{font-size:1rem !important;line-height
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:optimizeLegibility;}
 </style>
+
+<style id="portada2-css">
+
+/* ===== MÁS CONTRASTE EN LA PORTADA ===== */
+#inicio.hero{background:linear-gradient(160deg,#3a0612 0%,#2a0510 45%,#14030a 100%) !important}
+#inicio .hero-pattern{opacity:.1 !important}
+#inicio .hero-content>div>div[style*="Cinzel"]{color:#f6dc8f !important;opacity:1 !important;font-weight:700 !important;text-shadow:0 2px 10px rgba(0,0,0,.8) !important}
+#inicio h1{color:#f6dc8f !important;text-shadow:0 3px 16px rgba(0,0,0,.85) !important}
+#inicio .hero-subtitle{color:#fff !important;font-weight:600 !important;font-size:1.35rem !important;opacity:1 !important}
+#inicio .hero-lema{color:#fff !important;font-weight:500 !important;font-style:normal !important;font-size:1.35rem !important;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+#inicio .hb-linea{color:#fff;border-color:#e0bf63;background:rgba(0,0,0,.25)}
+.p2-eye{font-weight:700}
+#quienes-somos .p2-eye{color:#f6dc8f !important}
+#quienes-somos .p2-cita{color:#fff;font-weight:500;font-size:1.35rem}
+#quienes-somos .p2-firma{color:#f6dc8f;font-weight:700}
+#quienes-somos .p2-enl a{color:#fff;font-weight:600;background:rgba(255,255,255,.07);border-color:rgba(224,191,99,.7)}
+#ultimo-video span{color:#f6dc8f !important;font-weight:700}
+.p2-txt{font-weight:500}
+/* ===== PORTADA COMPACTA ===== */
+#inicio.hero{min-height:auto !important;padding:46px 0 54px}
+#inicio .hero-content{gap:44px !important}
+#inicio img.hero-virgen{height:380px !important;max-width:240px !important;width:auto !important}
+#inicio .hero-lema{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;font-style:italic;line-height:1.5;color:#f5f0e8;max-width:520px;margin:6px auto 26px;opacity:.95}
+#inicio .hero-botones{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+#inicio .hb{display:inline-block;padding:15px 30px;border-radius:50px;font-family:'Cinzel',serif;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-decoration:none;text-transform:uppercase;transition:transform .2s,box-shadow .2s}
+#inicio .hb:hover{transform:translateY(-2px)}
+#inicio .hb-oro{background:linear-gradient(135deg,#c9a84c,#e0bf63);color:#3a0812;box-shadow:0 6px 22px rgba(201,168,76,.35)}
+#inicio .hb-linea{border:2px solid #c9a84c;color:#f0d78c}
+@media (min-width:769px){#inicio .hero-content{flex-wrap:nowrap !important;max-width:1100px;margin:0 auto;text-align:left !important}#inicio .hero-content>div{max-width:620px;text-align:center}}
+@media (max-width:768px){
+  #inicio.hero{padding:26px 0 34px !important}
+  #inicio .hero-lema{font-size:1.25rem !important}
+  #inicio .hero-content{gap:14px !important;padding:10px 18px !important}
+  #inicio img.hero-virgen{height:210px !important;max-width:60vw !important;width:auto !important}
+  #inicio .hero-ornament{margin-bottom:8px !important}
+  #inicio .hero-subtitle{margin-bottom:6px !important}
+  #inicio .hero-lema{font-size:1.15rem;margin:4px auto 20px}
+  #inicio .hb{width:100%;max-width:330px;padding:15px 20px;font-size:.82rem}
+}
+/* intención dentro de «Próximas actividades» */
+.pa-intencion{margin:30px auto 0;max-width:640px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:center;text-align:left;background:linear-gradient(135deg,#4a0a1a,#6b1a2a);border:1px solid #c9a84c;border-radius:4px;padding:22px 26px;box-shadow:0 8px 24px rgba(74,10,26,.22)}
+.pa-intencion .pi-txt{flex:1 1 260px}
+.pa-intencion .pi-txt b{display:block;font-family:'Playfair Display',serif;font-size:1.35rem;color:#f5f0e8;margin-bottom:4px}
+.pa-intencion .pi-txt span{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;color:rgba(245,240,232,.85);line-height:1.45}
+.pa-intencion a{display:inline-block;background:linear-gradient(135deg,#c9a84c,#e0bf63);color:#3a0812;text-decoration:none;padding:13px 26px;border-radius:50px;font-family:'Cinzel',serif;font-weight:700;font-size:.8rem;letter-spacing:.08em;white-space:nowrap}
+/* bloques nuevos */
+.p2-sec{padding:64px 22px;border-top:3px solid #c9a84c}
+.p2-in{max-width:900px;margin:0 auto;text-align:center}
+.p2-eye{font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.28em;text-transform:uppercase}
+.p2-h{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;margin:10px 0 12px}
+.p2-orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 22px}
+.p2-orn i{width:60px;height:1px;background:#c9a84c}.p2-orn b{width:6px;height:6px;background:#c9a84c;transform:rotate(45deg)}
+.p2-txt{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.28rem;line-height:1.65;max-width:700px;margin:0 auto 26px}
+.p2-datos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:720px;margin:0 auto 30px}
+.p2-dato{background:#fff;border-top:3px solid #c9a84c;padding:18px 10px;box-shadow:0 4px 16px rgba(74,10,26,.08)}
+.p2-dato b{display:block;font-family:'Playfair Display',serif;font-size:1.9rem;color:#6b1a2a;line-height:1}
+.p2-dato span{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.02rem;color:#5c3d2e;margin-top:6px;line-height:1.3}
+.p2-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.p2-b{display:inline-block;padding:14px 28px;border-radius:50px;font-family:'Cinzel',serif;font-weight:700;font-size:.82rem;letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
+.p2-b-gr{background:linear-gradient(135deg,#6b1a2a,#4a0a1a);color:#f5f0e8;border:2px solid #c9a84c}
+.p2-b-oro{background:linear-gradient(135deg,#c9a84c,#e0bf63);color:#3a0812}
+.p2-b-lin{border:2px solid #c9a84c;color:#f0d78c}
+.p2-cita{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;line-height:1.6;color:#f5f0e8;max-width:680px;margin:0 auto 8px}
+.p2-firma{font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.14em;color:#e0bf63;margin-bottom:28px}
+.p2-enl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:0 auto 28px}
+.p2-enl a{display:block;padding:16px 12px;border:1px solid rgba(201,168,76,.5);background:rgba(255,255,255,.04);font-family:'Cormorant Garamond',Georgia,serif;font-size:1.18rem;color:#f5f0e8;text-decoration:none;transition:background .2s,border-color .2s}
+.p2-enl a:hover{background:rgba(201,168,76,.14);border-color:#c9a84c}
+@media (max-width:768px){
+  .p2-sec{padding:48px 18px}
+  .p2-txt{font-size:1.18rem}
+  .p2-datos{gap:8px}.p2-dato{padding:14px 6px}.p2-dato b{font-size:1.5rem}.p2-dato span{font-size:.95rem}
+  .p2-enl{grid-template-columns:1fr 1fr}
+  .p2-b{width:100%;max-width:330px}
+}
+</style>
+
+<style id="menu2-css">
+
+/* ===== MÁS CONTRASTE EN CABECERA, BARRA Y MENÚ ===== */
+header .site-title{color:#f6dc8f !important;text-shadow:0 2px 8px rgba(0,0,0,.85) !important}
+header .site-subtitle{color:#fff !important;opacity:1 !important;text-shadow:0 1px 6px rgba(0,0,0,.85) !important}
+header nav ul#main-nav.m2>li>a.m2-top{font-size:.8rem;font-weight:700;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.ra-barra{font-size:1.15rem !important;font-weight:600 !important;color:#fff !important}
+.ra-barra b{color:#f6dc8f !important}
+.ra-barra .ra-flecha{color:#f0d78c !important;font-weight:700}
+.ra-meta{color:#e8c96a !important;font-weight:700 !important;font-size:.68rem !important}
+.ra-sub{color:#f6dc8f !important;font-weight:600 !important}
+.ra-ext{color:#fff !important;font-weight:500 !important;font-size:1.22rem !important}
+/* ===== MENÚ AGRUPADO (6 apartados) ===== */
+header nav ul#main-nav.m2{display:flex;flex-wrap:nowrap;gap:4px;align-items:center;justify-content:flex-end;margin:0;padding:0}
+header nav ul#main-nav.m2>li{position:relative;list-style:none}
+header nav ul#main-nav.m2>li>a.m2-top{display:flex;align-items:center;gap:6px;padding:10px 14px;font-family:'Cinzel',serif;font-size:.74rem;letter-spacing:.12em;color:#fff;text-transform:uppercase;text-decoration:none;border-radius:3px;white-space:nowrap}
+header nav ul#main-nav.m2>li>a.m2-top:hover,header nav ul#main-nav.m2>li.m2-act>a.m2-top{color:#e0bf63;background:rgba(201,168,76,.14)}
+header nav ul#main-nav.m2 .m2-car{display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.8}
+header nav ul#main-nav.m2 ul.m2-sub{display:none;position:absolute;top:100%;left:0;min-width:250px;background:#3a0810;border:1px solid rgba(201,168,76,.45);border-top:2px solid #c9a84c;box-shadow:0 12px 30px rgba(0,0,0,.45);padding:6px 0;margin:0;z-index:100000;flex-direction:column}
+header nav ul#main-nav.m2>li:last-child ul.m2-sub,header nav ul#main-nav.m2>li:nth-last-child(2) ul.m2-sub{left:auto;right:0}
+@media (min-width:1025px){header nav ul#main-nav.m2>li.m2-has:hover>ul.m2-sub,header nav ul#main-nav.m2>li.m2-has:focus-within>ul.m2-sub{display:flex}}
+header nav ul#main-nav.m2 ul.m2-sub li{list-style:none;width:100%}
+header nav ul#main-nav.m2 ul.m2-sub a{display:block;padding:11px 20px;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.08rem;letter-spacing:.01em;text-transform:none;color:#f5f0e8;text-decoration:none;white-space:nowrap;border:0}
+header nav ul#main-nav.m2 ul.m2-sub a:hover{background:rgba(201,168,76,.16);color:#e0bf63}
+@media (max-width:1024px){
+  header nav ul#main-nav.m2{display:none !important;flex-direction:column !important;align-items:stretch !important;padding:6px 0 14px !important;max-height:calc(100vh - 80px);overflow-y:auto !important}
+  header nav #nav-check:checked ~ ul#main-nav.m2{display:flex !important}
+  header nav ul#main-nav.m2>li{width:100% !important;border-bottom:1px solid rgba(201,168,76,.2) !important}
+  header nav ul#main-nav.m2>li>a.m2-top{justify-content:space-between !important;padding:16px 24px !important;font-size:.85rem !important;letter-spacing:.12em !important;color:#f5f0e8 !important;background:none !important}
+  header nav ul#main-nav.m2>li.m2-act>a.m2-top{color:#e0bf63 !important}
+  header nav ul#main-nav.m2 .m2-car{float:right;margin-top:4px;width:9px;height:9px;transition:transform .2s}
+  header nav ul#main-nav.m2>li.m2-open .m2-car{transform:rotate(-135deg) translateY(-2px)}
+  header nav ul#main-nav.m2 ul.m2-sub{position:static !important;display:none !important;box-shadow:none !important;border:0 !important;border-left:2px solid #c9a84c !important;margin:0 0 12px 24px !important;padding:0 !important;background:rgba(0,0,0,.18) !important;min-width:0 !important}
+  header nav ul#main-nav.m2>li.m2-open>ul.m2-sub{display:flex !important}
+  header nav ul#main-nav.m2 ul.m2-sub li{border:0 !important}
+  header nav ul#main-nav.m2 ul.m2-sub a{padding:12px 18px !important;font-family:'Cormorant Garamond',Georgia,serif !important;font-size:1.15rem !important;text-transform:none !important;letter-spacing:0 !important;border:0 !important;white-space:normal !important}
+}
+</style>
 </head>
 <body>
 
@@ -2262,24 +2376,49 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
         <span style="display:block;width:26px;height:2px;background:#c9a84c;border-radius:2px;pointer-events:none;"></span>
         <span style="display:block;width:26px;height:2px;background:#c9a84c;border-radius:2px;pointer-events:none;"></span>
       </label>
-      <ul id="main-nav">
-        <li><a href="#bienvenida">Bienvenida</a></li>
-        <li><a href="cursos.html">Cursos</a></li>
-        <li><a href="reflexiones.html">Reflexiones</a></li>
-        <li><a href="hemeroteca.html">Hemeroteca</a></li>
-        <li><a href="videos.html">Vídeos</a></li>
-        <li><a href="intenciones.html">Intenciones</a></li>
-        <li><a href="noticias.html">Noticias</a></li>
-        <li><a href="organigrama.html">Organigrama</a></li>
-        <li><a href="#apostolado">Apostolado</a></li>
-        <li><a href="#historia">Historia</a></li>
-        <li><a href="#mensaje">Mensaje</a></li>
-        <li><a href="#directo">En Directo</a></li>
-        <li><a href="#formacion">Formación</a></li>
-        <li><a href="canciones.html">Canciones</a></li>
-        <li><a href="#unete">Únete</a></li>
-        <li><a href="enlaces.html">Enlaces</a></li>
-      </ul>
+      <ul id="main-nav" class="m2">
+  <li class="m2-has"><a href="reflexiones.html" class="m2-top">Reflexiones<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="reflexiones.html">Reflexión del mes</a></li>
+      <li><a href="hemeroteca.html">Hemeroteca</a></li>
+    </ul>
+  </li>
+  <li class=""><a href="videos.html" class="m2-top">Vídeos</a></li>
+  <li class="m2-has"><a href="cursos.html" class="m2-top">Cursos<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="cursos.html">Cursos de consagración</a></li>
+      <li><a href="formacion.html">Formación online</a></li>
+    </ul>
+  </li>
+  <li class="m2-has"><a href="index.html#proximas-actividades" class="m2-top">Oración<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="index.html#proximas-actividades">Próximas actividades</a></li>
+      <li><a href="intenciones.html">Intenciones para la Hora Santa</a></li>
+      <li><a href="rosario-aurora.html">Rosario de la Aurora</a></li>
+      <li><a href="canciones.html">Canciones</a></li>
+      <li><a href="fatima.html#directo">Capilla de Fátima en directo</a></li>
+    </ul>
+  </li>
+  <li class="m2-has"><a href="fatima.html" class="m2-top">Fátima<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="fatima.html#historia">Historia de Fátima</a></li>
+      <li><a href="fatima.html#mensaje">El Mensaje de Fátima</a></li>
+      <li><a href="fatima.html#directo">Capilla en directo</a></li>
+    </ul>
+  </li>
+  <li class="m2-has"><a href="nosotros.html" class="m2-top">Nosotros<span class="m2-car" aria-hidden="true"></span></a>
+    <ul class="m2-sub">
+      <li><a href="nosotros.html#bienvenida">Carta de bienvenida</a></li>
+      <li><a href="nosotros.html#apostolado">Qué es el Apostolado</a></li>
+      <li><a href="organigrama.html">Organigrama</a></li>
+      <li><a href="noticias.html">Noticias</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="lazos-amor-mariano.html">Lazos de Amor Mariano</a></li>
+      <li><a href="enlaces.html">Enlaces</a></li>
+      <li><a href="nosotros.html#unete">Únete</a></li>
+    </ul>
+  </li>
+</ul>
     </nav>
   </div>
 </header>
@@ -2291,7 +2430,7 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
   <div class="hero-pattern"></div>
   <div class="hero-glow"></div>
   <div class="hero-content" style="display:flex;align-items:center;justify-content:center;gap:60px;flex-wrap:wrap;text-align:center;">
-    <img fetchpriority="high" src="3799d253309e.png" alt="Nuestra Señora de Fátima" style="height:420px;max-width:280px;object-fit:contain;filter:drop-shadow(0 0 40px rgba(201,168,76,0.4));animation:fadeInUp 1.4s ease both;flex-shrink:0;">
+    <img class="hero-virgen" fetchpriority="high" src="3799d253309e.png" alt="Nuestra Señora de Fátima" style="height:420px;max-width:280px;object-fit:contain;filter:drop-shadow(0 0 40px rgba(201,168,76,0.4));animation:fadeInUp 1.4s ease both;flex-shrink:0;">
     <div>
     <div class="hero-ornament">
       <div class="hero-ornament-line"></div>
@@ -2301,22 +2440,11 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
     <div style="font-family:'Cinzel',serif;font-size:1.3rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;opacity:1;text-shadow:0 2px 8px rgba(0,0,0,0.4);">Apostolado Mundial de Fátima</div>
     <h1 style="font-family:'Cinzel',serif;font-size:clamp(2.2rem,6vw,4.2rem);font-weight:700;color:var(--gold-light);letter-spacing:0.1em;text-shadow:0 2px 20px rgba(0,0,0,0.5);margin-bottom:14px;line-height:1.1;">Delegación de Mallorca</h1>
     <p class="hero-subtitle">Todos unidos en la oración</p>
-    <a href="#apostolado" class="hero-cta">Descubre nuestra misión</a>
-
-    <div style="margin-top:36px;padding-top:26px;border-top:1px solid rgba(201,168,76,0.25);">
-      <p style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);opacity:0.85;margin-bottom:18px;">En colaboración con</p>
-      <div style="display:flex;align-items:stretch;justify-content:center;gap:22px;flex-wrap:wrap;">
-        <a href="lazos-amor-mariano.html" style="text-decoration:none;display:flex;align-items:center;gap:10px;background:linear-gradient(160deg,rgba(90,16,32,0.55),rgba(138,32,48,0.35));border:1px solid rgba(201,168,76,0.45);border-radius:2px;padding:16px 26px;transition:transform 0.3s,border-color 0.3s;" onmouseover="this.style.transform='translateY(-3px)';this.style.borderColor='rgba(201,168,76,0.9)'" onmouseout="this.style.transform='translateY(0)';this.style.borderColor='rgba(201,168,76,0.45)'">
-          <span style="color:var(--gold);font-size:1.4rem;">✦</span>
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;font-weight:600;color:var(--gold-light);letter-spacing:0.03em;">Lazos de Amor Mariano</span>
-        </a>
-        <a href="rosario-aurora.html" style="text-decoration:none;display:flex;align-items:center;gap:10px;background:linear-gradient(160deg,rgba(90,16,32,0.55),rgba(138,32,48,0.35));border:1px solid rgba(201,168,76,0.45);border-radius:2px;padding:16px 26px;transition:transform 0.3s,border-color 0.3s;" onmouseover="this.style.transform='translateY(-3px)';this.style.borderColor='rgba(201,168,76,0.9)'" onmouseout="this.style.transform='translateY(0)';this.style.borderColor='rgba(201,168,76,0.45)'">
-          <span style="color:var(--gold);font-size:1.4rem;">✦</span>
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;font-weight:600;color:var(--gold-light);letter-spacing:0.03em;">Rosario de la Aurora</span>
-        </a>
-      </div>
+    <p class="hero-lema">Rezamos con María por la paz y la conversión del mundo, como Ella pidió en Fátima.</p>
+    <div class="hero-botones">
+      <a href="reflexiones.html" class="hb hb-oro">Leer la reflexión del mes</a>
+      <a href="videos.html" class="hb hb-linea">▶&nbsp; Ver vídeos</a>
     </div>
-
     </div>
   </div>
 </section>
@@ -2325,6 +2453,39 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
 <section id="reflexion-destacada">
   <div style="text-align:center;"><a href="reflexiones.html" style="font-family:'Cinzel',serif;color:#6b1a2a;">LEER LA REFLEXIÓN DEL MES →</a></div>
 </section>
+
+<!-- ===================== FRASE DEL DÍA (cambia sola cada día) ===================== -->
+<section id="frase-dia" style="background:linear-gradient(180deg,#f3ead8 0%,#faf6ee 100%);padding:46px 22px;border-top:3px solid #c9a84c;">
+  <div style="max-width:780px;margin:0 auto;text-align:center;">
+    <span class="p2-eye" style="color:#9a7a2c;">La frase de Fátima para hoy</span>
+    <blockquote id="fd-texto" style="font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(1.35rem,4.2vw,1.9rem);line-height:1.45;color:#4a0a1a;margin:16px 0 12px;">«Rezad el Rosario todos los días para alcanzar la paz para el mundo.»</blockquote>
+    <div id="fd-autor" style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.16em;color:#7a5a1c;font-weight:700;text-transform:uppercase;">Nuestra Señora · 13 de mayo de 1917</div>
+  </div>
+</section>
+<script>
+(function(){
+  var F=[
+   ['Rezad el Rosario todos los días para alcanzar la paz para el mundo y el fin de la guerra.','Nuestra Señora · 13 de mayo de 1917'],
+   ['No temáis. Soy el Ángel de la Paz. Orad conmigo.','El Ángel de la Paz · 1916'],
+   ['Mi Inmaculado Corazón será tu refugio y el camino que te conducirá hasta Dios.','Nuestra Señora · 13 de junio de 1917'],
+   ['¿Sufres mucho? No te desanimes. Yo nunca te dejaré.','Nuestra Señora · 13 de junio de 1917'],
+   ['Dios mío, yo creo, adoro, espero y os amo. Os pido perdón por los que no creen, no adoran, no esperan y no os aman.','Oración del Ángel · 1916'],
+   ['Por fin, mi Inmaculado Corazón triunfará.','Nuestra Señora · 13 de julio de 1917'],
+   ['Oh Jesús mío, perdónanos nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia.','Nuestra Señora · 13 de julio de 1917'],
+   ['Orad, orad mucho. Los Corazones de Jesús y de María tienen sobre vosotros designios de misericordia.','El Ángel de la Paz · 1916'],
+   ['Rezad, rezad mucho y haced sacrificios por los pecadores.','Nuestra Señora · 19 de agosto de 1917'],
+   ['Jesús quiere servirse de ti para hacerme conocer y amar.','Nuestra Señora a Lucía · 13 de junio de 1917'],
+   ['Soy la Señora del Rosario. Continuad rezando siempre el Rosario todos los días.','Nuestra Señora · 13 de octubre de 1917'],
+   ['Los Corazones de Jesús y María están atentos a la voz de vuestras súplicas.','El Ángel de la Paz · 1916'],
+   ['No ofendan más a Dios Nuestro Señor, que ya está muy ofendido.','Nuestra Señora · 13 de octubre de 1917'],
+   ['Oh Jesús, es por vuestro amor, por la conversión de los pecadores y en reparación por los pecados cometidos contra el Inmaculado Corazón de María.','Nuestra Señora · 13 de julio de 1917']
+  ];
+  var hoy=new Date(), ini=new Date(hoy.getFullYear(),0,0);
+  var n=Math.floor((hoy-ini)/864e5)%F.length, t=document.getElementById('fd-texto'), a=document.getElementById('fd-autor');
+  if(t&&a){t.textContent='«'+F[n][0]+'»'; a.textContent=F[n][1];}
+})();
+</script>
+
 
 <!-- ===================== ÚLTIMO VÍDEO (se actualiza solo desde YouTube) ===================== -->
 <section id="ultimo-video" style="background:linear-gradient(160deg,var(--burgundy-dark,#4a0a1a) 0%,#3A0A18 45%,#1C0508 100%);padding:64px 24px;border-top:3px solid #c9a84c;">
@@ -2352,7 +2513,11 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
     <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:#5c3d2e;margin:0 0 26px;">Parroquia de la Purísima Concepción · La Vileta · Camí de la Vileta, 183 · Palma</p>
     <div id="pa-lista" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;text-align:left;"></div>
     <noscript><p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:#2c1810;">1.º y 3.º lunes de cada mes: Lectio Divina (local parroquial). 2.º y 4.º lunes: Hora Santa con María (templo). De 19:45 a 20:45 h.</p></noscript>
-    <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;font-style:italic;color:#6b4a3a;margin:22px 0 0;">Cualquier cambio se avisa en nuestro <a href="https://chat.whatsapp.com/Jp37U8rdcur7d0eeYimJdJ" target="_blank" rel="noopener" style="color:#6b1a2a;font-weight:700;">grupo de WhatsApp</a>. ¿Tienes una intención? <a href="intenciones.html" style="color:#6b1a2a;font-weight:700;">Déjala aquí</a>.</p>
+    <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;font-style:italic;color:#6b4a3a;margin:22px 0 0;">Cualquier cambio se avisa en nuestro <a href="https://chat.whatsapp.com/Jp37U8rdcur7d0eeYimJdJ" target="_blank" rel="noopener" style="color:#6b1a2a;font-weight:700;">grupo de WhatsApp</a>.</p>
+      <div class="pa-intencion">
+      <div class="pi-txt"><b>🕯️ ¿Por quién quieres que recemos?</b><span>Déjanos tu intención y la presentaremos ante el Santísimo en la próxima Hora Santa con María.</span></div>
+      <a href="intenciones.html">Dejar mi intención</a>
+    </div>
   </div>
 </section>
 <script>
@@ -2376,7 +2541,7 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
     var t=e.hs?'Hora Santa con María':'Lectio Divina', sub=e.hs?'Adoración y Santo Rosario · Templo':'Escucha orante de la Palabra · Local parroquial';
     var hoy=(e.f.toDateString()===ahora.toDateString());
     html+='<div style="background:'+(i===0?'linear-gradient(160deg,#5a0f22,#3a0812)':'#fff')+';color:'+(i===0?'#f8f1e3':'#2c1810')+';border-top:3px solid #c9a84c;padding:16px 18px;box-shadow:0 4px 16px rgba(58,8,18,.10);">'
-      +'<div style="font-family:Cinzel,serif;font-size:0.6rem;letter-spacing:0.16em;text-transform:uppercase;color:'+(i===0?'#e0bf63':'#9a7a2c')+';">'+(hoy?'Hoy':(i===0?'Próxima cita':'Después'))+'</div>'
+      +'<div style="font-family:Cinzel,serif;font-size:'+(i===0?'0.72rem':'0.6rem')+';font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:'+(i===0?'#f6dc8f':'#9a7a2c')+';">'+(hoy?'Hoy, a las 19:45 h':(i===0?'Próxima cita · '+(function(){var dd=Math.round((new Date(e.f.getFullYear(),e.f.getMonth(),e.f.getDate())-new Date(ahora.getFullYear(),ahora.getMonth(),ahora.getDate()))/864e5);return dd===1?'¡mañana!':'faltan '+dd+' días';})():'Después'))+'</div>'
       +'<div style="font-family:\'Playfair Display\',serif;font-weight:700;font-size:1.15rem;margin-top:4px;">'+t+'</div>'
       +'<div style="font-family:\'Cormorant Garamond\',serif;font-size:1.1rem;font-weight:700;margin-top:6px;">'+fecha+'</div>'
       +'<div style="font-family:\'Cormorant Garamond\',serif;font-size:1rem;margin-top:2px;">19:45 – 20:45 h</div>'
@@ -2386,25 +2551,7 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
 })();
 </script>
 
-<!-- ===================== INTENCIONES PARA LA HORA SANTA ===================== -->
-<section id="intenciones-inicio" style="background:linear-gradient(180deg,#faf6ee 0%,#f3ead8 100%);padding:60px 24px;border-top:3px solid #c9a84c;">
-  <div style="max-width:760px;margin:0 auto;text-align:center;">
-    <svg viewBox="0 0 60 120" width="56" height="112" aria-hidden="true" style="display:block;margin:0 auto;">
-  <defs><radialGradient id="glow2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffe9a8" stop-opacity=".9"/><stop offset="100%" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
-  <linearGradient id="wax2" x1="0" x2="1"><stop offset="0" stop-color="#efe4cc"/><stop offset=".5" stop-color="#fffaf0"/><stop offset="1" stop-color="#e2d4b4"/></linearGradient></defs>
-  <circle cx="30" cy="26" r="26" fill="url(#glow2)"><animate attributeName="r" values="24;28;24" dur="3s" repeatCount="indefinite"/></circle>
-  <path d="M30 8 C36 18 38 26 30 36 C22 26 24 18 30 8Z" fill="#f5b942"><animate attributeName="d" dur="1.6s" repeatCount="indefinite" values="M30 8 C36 18 38 26 30 36 C22 26 24 18 30 8Z;M30 10 C35 19 37 27 30 36 C23 27 25 19 30 10Z;M30 8 C36 18 38 26 30 36 C22 26 24 18 30 8Z"/></path>
-  <path d="M30 18 C33 24 33 29 30 34 C27 29 27 24 30 18Z" fill="#fff6d6"/>
-  <rect x="29" y="34" width="2" height="6" fill="#3a2418"/>
-  <rect x="18" y="40" width="24" height="70" rx="3" fill="url(#wax2)" stroke="#c9a84c" stroke-width="1"/>
-  <rect x="12" y="108" width="36" height="8" rx="2" fill="#c9a84c"/>
-</svg>
-    <span style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.25em;color:#9a7a2c;text-transform:uppercase;display:block;margin-top:14px;">Hora Santa con María</span>
-    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.4rem);color:#4a0a1a;margin:10px 0 14px;line-height:1.15;">¿Por quién quieres que recemos?</h2>
-    <p style="font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.6;color:#24120a;margin:0 0 26px;">Déjanos tu intención y la presentaremos ante el Santísimo, por medio del Inmaculado Corazón de María, en nuestra próxima Hora Santa.</p>
-    <a href="intenciones.html" style="display:inline-block;background:linear-gradient(135deg,#6b1a2a,#4a0a1a);color:#f5f0e8;text-decoration:none;padding:16px 36px;border-radius:50px;font-family:'Cinzel',serif;font-weight:700;font-size:0.95rem;letter-spacing:0.08em;box-shadow:0 6px 20px rgba(74,10,26,0.3);border:2px solid #c9a84c;">🕯️&nbsp; DEJAR MI INTENCIÓN</a>
-  </div>
-</section>
+
 
 <!-- ===================== GRUPO DE WHATSAPP ===================== -->
 <section id="whatsapp" style="background:linear-gradient(180deg,#faf6ee 0%,#f3ead8 100%);padding:64px 24px;border-top:3px solid #c9a84c;border-bottom:3px solid #c9a84c;">
@@ -2424,680 +2571,49 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
   <style>@media (max-width:700px){#whatsapp .wa-qr{display:none !important;}}</style>
 </section>
 
-<!-- ===================== VÍDEO PROMOCIONAL ===================== -->
-<section id="video-promocional" style="background:linear-gradient(160deg,var(--burgundy-dark) 0%,#3A0A18 45%,#1C0508 100%);padding:80px 24px;">
-  <div class="section-header">
-    <span class="section-eyebrow">Nuestro Apostolado</span>
-    <h2 class="section-title" style="color:var(--gold-light)">Vídeo Promocional</h2>
-    <div class="section-divider">
-      <div class="section-divider-line" style="background:var(--gold)"></div>
-      <div class="section-divider-diamond" style="background:var(--gold)"></div>
-      <div class="section-divider-line" style="background:var(--gold)"></div>
+<!-- ===================== FÁTIMA EN UN MINUTO ===================== -->
+<section id="fatima-resumen" class="p2-sec" style="background:linear-gradient(180deg,#faf6ee 0%,#f3ead8 100%);">
+  <div class="p2-in">
+    <span class="p2-eye" style="color:#9a7a2c;">Portugal, 1917</span>
+    <h2 class="p2-h" style="color:#4a0a1a;">Fátima en un minuto</h2>
+    <div class="p2-orn"><i></i><b></b><i></i></div>
+    <p class="p2-txt" style="color:#24120a;">En 1917, en Cova da Iria, la Virgen se apareció a tres niños pastores: <b>Lucía, Francisco y Jacinta</b>. Un año antes, un Ángel los había preparado. Su petición sigue viva hoy: <b>rezar el Rosario cada día</b>, ofrecer sacrificios por la conversión de los pecadores y consagrarse a su <b>Inmaculado Corazón</b>.</p>
+    <div class="p2-datos">
+      <div class="p2-dato"><b>6</b><span>apariciones de la Virgen, de mayo a octubre</span></div>
+      <div class="p2-dato"><b>3</b><span>pastorcitos; dos de ellos, hoy santos</span></div>
+      <div class="p2-dato"><b>13·X</b><span>el Milagro del Sol ante una multitud</span></div>
     </div>
-  </div>
-  <div style="max-width:420px;margin:0 auto;border:3px solid var(--gold);box-shadow:0 8px 40px rgba(0,0,0,0.5);">
-    <div style="position:relative;width:100%;padding-top:177.78%;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/DhrNK9Udj_A?rel=0" title="Apostolado Mundial de Fátima · Delegación de Mallorca" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-  </div>
-  <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:rgba(245,240,232,0.96);text-align:center;max-width:600px;margin:24px auto 0;">Todos unidos en la oración, caminando junto a María hacia Jesús.</p>
-</section>
-
-<!-- ===================== BIENVENIDA ===================== -->
-<section id="bienvenida">
-  <div class="section">
-    <div class="section-header">
-      <span class="section-eyebrow">Palabra del Delegado</span>
-      <h2 class="section-title" style="color:var(--gold-light)">Carta de Bienvenida</h2>
-      <div class="section-divider">
-        <div class="section-divider-line" style="background:var(--gold)"></div>
-        <div class="section-divider-diamond" style="background:var(--gold)"></div>
-        <div class="section-divider-line" style="background:var(--gold)"></div>
-      </div>
-    </div>
-    <div class="welcome-card">
-      <!-- Carta de bienvenida del Delegado -->
-      <div style="display:flex;gap:48px;align-items:flex-start;flex-wrap:wrap;text-align:left;">
-        
-        <!-- Foto del delegado -->
-        <div style="flex-shrink:0;text-align:center;">
-          <img loading="lazy" decoding="async" src="4474f8ed23f7.jpg" alt="Delegado del Apostolado Mundial de Fátima en Mallorca"
-            style="width:180px;height:180px;object-fit:cover;object-position:top;border-radius:50%;border:3px solid var(--gold);box-shadow:0 4px 24px rgba(0,0,0,0.4);">
-          <div style="margin-top:12px;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:var(--gold);text-transform:uppercase;">Delegado</div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:var(--gold-pale);font-style:italic;">Apostolado Mundial de Fátima<br>Delegación de Mallorca</div>
-        </div>
-
-        <!-- Texto de la carta -->
-        <div style="flex:1;min-width:280px;" id="bienvenida-texto-wrapper">
-          <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.25em;color:var(--gold);text-transform:uppercase;margin-bottom:16px;" id="bienvenida-titulo">
-            Queridos hermanos y hermanas en la fe
-          </div>
-
-          <div class="welcome-text" id="bienvenida-texto" style="font-size:1.1rem;text-align:left;">
-            <p style="margin-bottom:16px;">Es para mí una gran alegría y un honor daros la bienvenida a la página web del <strong style="color:var(--gold-light);">Apostolado Mundial de Fátima — Delegación de Mallorca</strong>. Aquí, en nuestra hermosa isla, hemos sentido la llamada de Nuestra Señora a vivir y difundir su Mensaje con el mismo ardor que la llevó a aparecerse a tres humildes pastorcitos en Cova da Iria hace más de cien años.</p>
-
-            <p style="margin-bottom:16px;">El Apostolado Mundial de Fátima, reconocido por la Santa Sede como Asociación Pública Internacional de Fieles, nos invita a asumir un compromiso de conversión personal, de oración diaria del Santo Rosario y de devoción al Inmaculado Corazón de María. En Mallorca queremos ser fieles a ese carisma: una comunidad unida en la oración, que trabaja por la paz y la conversión del mundo desde el corazón de nuestra tierra.</p>
-
-            <p style="margin-bottom:16px;">En este camino no estamos solos. Tenemos la gracia de colaborar con <strong style="color:var(--gold-light);">Lazos de Amor Mariano</strong>, un movimiento de espiritualidad mariana que agrupa familias, jóvenes y personas de toda condición en torno a la Virgen, y que nos ofrece retiros espirituales y una formación doctrinal continua que enriquece profundamente nuestra fe. Su carisma evangelizador y su amor a María son una fuente de inspiración para nuestra delegación.</p>
-
-            <p style="margin-bottom:16px;">Colaboramos también con el <strong style="color:var(--gold-light);">Rosario de la Aurora</strong>, una hermosa tradición de oración comunitaria que recupera la costumbre de rezar el Rosario al amanecer por las calles, llevando a la Virgen al corazón de los barrios y de las personas. En Mallorca, esta práctica es un signo visible de nuestra fe y un testimonio de esperanza para todos los que nos ven pasar.</p>
-
-            <p>Os invito a conocernos, a rezar con nosotros y, si sentís el llamado, a uniros a esta familia. Nuestra Señora de Fátima prometió que su Corazón Inmaculado triunfaría. Sed parte de ese triunfo.</p>
-          </div>
-
-          <div style="margin-top:28px;padding-top:20px;border-top:1px solid rgba(201,168,76,0.3);">
-            <div class="welcome-signature" id="bienvenida-firma" style="font-size:1rem;font-style:normal;">
-              Con afecto en Cristo y en María,<br>
-              <strong style="color:var(--gold-light);">Rafael Verger Terrasa</strong><br>
-              <span style="font-size:0.95rem;opacity:0.85;">Delegado del Apostolado Mundial de Fátima en Mallorca</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <div class="welcome-pending" id="bienvenida-pending" style="display:none;"></div>
+    <div class="p2-btns">
+      <a href="fatima.html#historia" class="p2-b p2-b-gr">Conocer la historia</a>
+      <a href="fatima.html#mensaje" class="p2-b p2-b-gr">Leer el Mensaje</a>
     </div>
   </div>
 </section>
 
-<!-- ===================== REFLEXIONES ===================== -->
-
-
-<!-- ===================== ORGANIGRAMA ===================== -->
-<section id="organigrama" style="background:linear-gradient(135deg,var(--burgundy-dark),var(--burgundy));padding:48px 24px;text-align:center;">
-  <div style="max-width:600px;margin:0 auto;">
-    <span style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:12px;">Estructura</span>
-    <h2 style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--ivory);margin-bottom:20px;">Organigrama de la Delegación</h2>
-    <a href="organigrama.html" style="display:inline-block;padding:14px 40px;border:1.5px solid var(--gold);color:var(--gold-light);font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;transition:all 0.4s;">Ver Organigrama &rarr;</a>
+<!-- ===================== QUIÉNES SOMOS ===================== -->
+<section id="quienes-somos" class="p2-sec" style="background:linear-gradient(160deg,#4a0a1a 0%,#3A0A18 50%,#1C0508 100%);">
+  <div class="p2-in">
+    <span class="p2-eye" style="color:#e0bf63;">Quiénes somos</span>
+    <h2 class="p2-h" style="color:#f5f0e8;">Una familia que reza unida</h2>
+    <div class="p2-orn"><i></i><b></b><i></i></div>
+    <p class="p2-cita">«Aquí, en nuestra hermosa isla, hemos sentido la llamada de Nuestra Señora a vivir y difundir su Mensaje con el mismo ardor que la llevó a aparecerse a tres humildes pastorcitos en Cova da Iria.»</p>
+    <div class="p2-firma">RAFAEL VERGER TERRASA · DELEGADO EN MALLORCA</div>
+    <div class="p2-enl">
+      <a href="nosotros.html#bienvenida">Carta de bienvenida</a>
+      <a href="nosotros.html#apostolado">Qué es el Apostolado</a>
+      <a href="organigrama.html">Organigrama</a>
+      <a href="lazos-amor-mariano.html">Lazos de Amor Mariano</a>
+      <a href="rosario-aurora.html">Rosario de la Aurora</a>
+      <a href="noticias.html">Noticias</a>
+    </div>
+    <a href="nosotros.html#unete" class="p2-b p2-b-oro">Únete a la Delegación</a>
   </div>
 </section>
 
-<!-- ===================== APOSTOLADO ===================== -->
-<section id="apostolado">
-  <div class="section">
-    <div class="section-header">
-      <span class="section-eyebrow">Quiénes somos</span>
-      <h2 class="section-title">¿Qué es el Apostolado Mundial de Fátima?</h2>
-      <div class="section-divider">
-        <div class="section-divider-line"></div>
-        <div class="section-divider-diamond"></div>
-        <div class="section-divider-line"></div>
-      </div>
-    </div>
 
-    <div class="apostolado-grid">
-      <div class="apostolado-text">
-        <p>El Apostolado Mundial de Fátima es una Asociación Pública Internacional de Fieles de la Iglesia Católica, reconocida oficialmente mediante Decreto del Consejo Pontificio para los Laicos el 7 de octubre de 2005, festividad de Nuestra Señora del Rosario, con confirmación definitiva el 18 de noviembre de 2010. Su sede internacional se encuentra en la Domus Pacis, en Fátima, Portugal.</p>
 
-        <p>Sus raíces se remontan a 1947 en una pequeña parroquia de New Jersey, Estados Unidos, donde el Padre Harold Colgan, tras recuperarse milagrosamente de una grave enfermedad por intercesión de la Virgen, dedicó su vida a difundir el Mensaje de Fátima. Junto con el escritor y conferenciante John Haffert, fundó lo que se conocería inicialmente como el <em>Ejército Azul de Nuestra Señora de Fátima</em>. El crecimiento fue extraordinario: un millón de miembros en 1950, cinco millones en 1953. Con el tiempo y el impulso del Pontificado de San Juan Pablo II, el movimiento evolucionó hasta su nombre actual, reflejando su vocación universal de Nueva Evangelización a través del auténtico Mensaje de Nuestra Señora.</p>
 
-        <p>Sus objetivos fundamentales son tres: promover la doctrina auténtica de la Iglesia Católica y los principios del Evangelio; impulsar la santificación personal de sus miembros mediante la vivencia fiel del Mensaje de Fátima; y contribuir al bien común difundiendo ese mismo Mensaje por todo el mundo.</p>
 
-        <div class="mission-box">
-          <h3>Nuestra Misión</h3>
-          <p>"Conocer, vivir y difundir el Mensaje de Fátima en sintonía con la misión evangelizadora de la Iglesia, para la conversión del mundo y el triunfo del Inmaculado Corazón de María."</p>
-        </div>
-      </div>
-
-      <div>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-year">1947</div>
-            <div class="timeline-desc">El P. Harold Colgan y John Haffert fundan el Ejército Azul de Nuestra Señora de Fátima en Nueva Jersey, EE.UU.</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">1950</div>
-            <div class="timeline-desc">Un millón de miembros registrados. El Papa Pío XII bendice el movimiento.</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">1956</div>
-            <div class="timeline-desc">Se adoptan los primeros Estatutos Internacionales, aprobados ad experimentum por la Santa Sede.</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">1982</div>
-            <div class="timeline-desc">El Consejo Pontificio para los Laicos recomienda adoptar progresivamente el nombre de "Apostolado Mundial de Fátima".</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">2005</div>
-            <div class="timeline-desc">Reconocimiento oficial como Asociación Pública Internacional de Fieles por el Consejo Pontificio para los Laicos, el 7 de octubre.</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">2010</div>
-            <div class="timeline-desc">Aprobación definitiva de los Estatutos Internacionales con personalidad jurídica plena.</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">2022</div>
-            <div class="timeline-desc">El Prof. Michael Ogunu, de Nigeria, es elegido Presidente Internacional en la Asamblea General de Fátima.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== HISTORIA DE FÁTIMA ===================== -->
-<section id="historia" style="background:linear-gradient(180deg,#f5f0e6 0%,#faf7f0 100%);padding:80px 0;">
-  <div style="max-width:1100px;margin:0 auto;padding:0 24px;">
-    <div style="text-align:center;margin-bottom:48px;">
-      <span style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;display:block;margin-bottom:12px;">Portugal, 1917</span>
-      <h2 style="font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:600;color:#4a0a1a;margin-bottom:16px;">Historia de Fátima</h2>
-      <div style="display:flex;align-items:center;justify-content:center;gap:12px;">
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-        <div style="width:6px;height:6px;background:#c9a84c;transform:rotate(45deg);"></div>
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-      </div>
-    </div>
-
-    <!-- Tab buttons -->
-    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px;">
-      <button onclick="verTab('angel')" id="tbtn-angel"
-        style="padding:12px 22px;background:#7a1a2e;border:1px solid #c9a84c;color:#f5f0e8;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;">
-        Apariciones del Ángel
-      </button>
-      <button onclick="verTab('senora')" id="tbtn-senora"
-        style="padding:12px 22px;background:transparent;border:1px solid #c9a84c;color:#7a1a2e;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;">
-        Apariciones de Nuestra Señora
-      </button>
-      <button onclick="verTab('videntes')" id="tbtn-videntes"
-        style="padding:12px 22px;background:transparent;border:1px solid #c9a84c;color:#7a1a2e;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;">
-        Los Videntes
-      </button>
-      <button onclick="verTab('contexto')" id="tbtn-contexto"
-        style="padding:12px 22px;background:transparent;border:1px solid #c9a84c;color:#7a1a2e;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;">
-        Contexto Histórico
-      </button>
-    </div>
-
-    <!-- Tab contents -->
-    <div id="htab-angel" style="background:#fff;border-top:4px solid #c9a84c;padding:40px;box-shadow:0 4px 20px rgba(80,20,20,0.08);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#4a0a1a;margin-bottom:20px;">Las Apariciones del Ángel (1916)</h3>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;">En 1916, un año antes de las apariciones de la Virgen, tres pastorcillos —Lucía, Francisco y Jacinta— recibieron tres visitas de un Ángel en la Cova da Iria y en el Loca do Cabeço, cerca de Fátima. El Ángel se identificó como el «Ángel de Portugal» y el «Ángel de la Paz».</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;"><strong>Primera aparición (Primavera 1916):</strong> El Ángel apareció resplandeciente como la nieve y les enseñó a orar: <em>«¡Oh Dios mío! Creo, adoro, espero y os amo. Os pido perdón para los que no creen, no adoran, no esperan y no os aman.»</em></p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;"><strong>Segunda aparición (Verano 1916):</strong> Les pidió orar y hacer sacrificios en reparación por los pecados y para obtener la conversión de los pecadores.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;"><strong>Tercera aparición (Otoño 1916):</strong> El Ángel llevó un cáliz con una hostia, de la que caían gotas de sangre. Los hizo comulgar, enseñándoles la oración reparadora: <em>«Santísima Trinidad, Padre, Hijo y Espíritu Santo, os adoro profundamente y os ofrezco el preciosísimo Cuerpo, Sangre, Alma y Divinidad de Jesucristo...»</em></p>
-    </div>
-
-    <div id="htab-senora" style="display:none;background:#fff;border-top:4px solid #c9a84c;padding:40px;box-shadow:0 4px 20px rgba(80,20,20,0.08);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#4a0a1a;margin-bottom:20px;">Las Apariciones de Nuestra Señora (1917)</h3>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;">Desde el 13 de mayo hasta el 13 de octubre de 1917, la Virgen María se apareció seis veces a los tres pastorcillos en la Cova da Iria. Cada aparición el día 13 de cada mes congregó a miles de peregrinos.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;"><strong>13 de mayo:</strong> La Virgen les pidió volver los días 13 durante seis meses y rezar el Rosario cada día para obtener la paz y el fin de la guerra.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;"><strong>13 de junio:</strong> Comunicó el secreto y pidió el rezo del Rosario y la devoción al Corazón Inmaculado de María.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;"><strong>13 de julio:</strong> Reveló el gran Secreto de Fátima en tres partes y pidió la consagración de Rusia a su Corazón Inmaculado.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;"><strong>19 de agosto:</strong> Apareció en Valinhos al haber sido los videntes retenidos por las autoridades el día 13.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;"><strong>13 de septiembre:</strong> Anunció que en octubre aparecerían también el Señor, Nuestra Señora de los Dolores y Nuestra Señora del Carmen.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;"><strong>13 de octubre — El Milagro del Sol:</strong> Ante unas 70.000 personas, el sol giró, danzó y pareció precipitarse sobre la tierra. La Virgen se identificó como «Nuestra Señora del Rosario» y pidió que se construyera una capilla en su honor.</p>
-    </div>
-
-    <div id="htab-videntes" style="display:none;background:#fff;border-top:4px solid #c9a84c;padding:40px;box-shadow:0 4px 20px rgba(80,20,20,0.08);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#4a0a1a;margin-bottom:20px;">Los Tres Videntes</h3>
-      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:28px;">
-        <div style="border-left:4px solid #c9a84c;padding:24px;">
-          <h4 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#7a1a2e;margin-bottom:12px;">Lucía dos Santos (1907–2005)</h4>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.85;color:#1a1a1a;">La mayor de los tres videntes. Fue la principal receptora de los mensajes y vivió para transmitirlos al mundo. Ingresó en las Carmelitas Descalzas en 1948. Fue beatificada junto a Francisco y Jacinta en 2017 por el Papa Francisco en Fátima.</p>
-        </div>
-        <div style="border-left:4px solid #c9a84c;padding:24px;">
-          <h4 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#7a1a2e;margin-bottom:12px;">Francisco Marto (1908–1919)</h4>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.85;color:#1a1a1a;">Hermano de Jacinta. Aunque veía a la Virgen no la oía. Su deseo era consolar a Jesús. Falleció con diez años a causa de la gripe española. Fue beatificado en el año 2000 por San Juan Pablo II y canonizado en 2017.</p>
-        </div>
-        <div style="border-left:4px solid #c9a84c;padding:24px;">
-          <h4 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#7a1a2e;margin-bottom:12px;">Jacinta Marto (1910–1920)</h4>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.85;color:#1a1a1a;">La más pequeña. Tuvo una sensibilidad especial por los pecadores y por el Santo Padre. Falleció en Lisboa con tan solo nueve años. Es la santa canonizada más joven de la historia de la Iglesia que no sufrió martirio.</p>
-        </div>
-      </div>
-    </div>
-
-    <div id="htab-contexto" style="display:none;background:#fff;border-top:4px solid #c9a84c;padding:40px;box-shadow:0 4px 20px rgba(80,20,20,0.08);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#4a0a1a;margin-bottom:20px;">Contexto Histórico</h3>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;">Las apariciones de Fátima tuvieron lugar en un momento especialmente convulso de la historia. Europa estaba sumida en la Primera Guerra Mundial (1914–1918), que causó millones de muertos. Portugal vivía una revolución anticlerical desde 1910, cuando se instauró la República y se suprimieron las órdenes religiosas.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;">En este contexto de sufrimiento y descristianización, la Virgen anunció que, si se escuchaba su mensaje, la guerra terminaría. Pero si los hombres no se convertían, vendría otra guerra peor. La Segunda Guerra Mundial (1939–1945) confirmó esta profecía.</p>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;color:#1a1a1a;">El mensaje de Fátima, con su llamada a la penitencia, al rezo del Rosario y a la devoción al Corazón Inmaculado de María, sigue siendo hoy más urgente que nunca, en un mundo que continúa alejándose de Dios.</p>
-    </div>
-
-    <script>
-      function verTab(id) {
-        var tabs = ['angel','senora','videntes','contexto'];
-        tabs.forEach(function(t) {
-          document.getElementById('htab-'+t).style.display = (t===id) ? 'block' : 'none';
-          var btn = document.getElementById('tbtn-'+t);
-          if(btn) {
-            btn.style.background = (t===id) ? '#7a1a2e' : 'transparent';
-            btn.style.color = (t===id) ? '#f5f0e8' : '#7a1a2e';
-          }
-        });
-      }
-    </script>
-  </div>
-</section>
-
-<!-- ===================== MENSAJE DE FÁTIMA ===================== -->
-<section id="mensaje" style="padding:80px 0;background:#fff;">
-  <div style="max-width:1100px;margin:0 auto;padding:0 24px;">
-    <div style="text-align:center;margin-bottom:48px;">
-      <span style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;display:block;margin-bottom:12px;">Doctrina y espiritualidad</span>
-      <h2 style="font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:600;color:#4a0a1a;margin-bottom:16px;">El Mensaje de Fátima</h2>
-      <div style="display:flex;align-items:center;justify-content:center;gap:12px;">
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-        <div style="width:6px;height:6px;background:#c9a84c;transform:rotate(45deg);"></div>
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-      </div>
-    </div>
-
-    <div style="border:1px solid rgba(201,168,76,0.3);overflow:hidden;">
-
-      <!-- Acordeón 1: La Llamada -->
-      <div style="border-bottom:1px solid rgba(201,168,76,0.3);">
-        <button onclick="toggleAcc('acc1')" style="width:100%;padding:22px 32px;background:transparent;border:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;text-align:left;">
-          <div style="display:flex;align-items:center;gap:16px;">
-            <span style="font-family:'Cinzel',serif;font-size:0.7rem;color:#c9a84c;">01</span>
-            <span style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#4a0a1a;font-weight:600;">La Llamada a la Conversión</span>
-          </div>
-          <span id="acc1-icon" style="font-size:1.4rem;color:#c9a84c;transition:transform 0.3s;">+</span>
-        </button>
-        <div id="acc1" style="display:none;padding:0 32px 28px;">
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;">El núcleo del mensaje de Fátima es la llamada urgente a la conversión personal y colectiva. La Virgen pidió que los hombres dejaran de ofender a Dios y se convirtieran de corazón.</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;">Esta conversión implica tres elementos esenciales: la enmienda de vida, la penitencia por los propios pecados y la reparación por los pecados ajenos. No es un mensaje de miedo sino de amor: Dios, por medio de María, advierte a sus hijos del peligro y les ofrece el camino de salvación.</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;font-style:italic;border-left:3px solid #c9a84c;padding-left:16px;">"¿Queréis ofreceros a Dios para soportar todos los sufrimientos que Él quiera enviaros, en acto de reparación por los pecados con que Él es ofendido, y de súplica por la conversión de los pecadores?" — Nuestra Señora, 13 de mayo de 1917</p>
-        </div>
-      </div>
-
-      <!-- Acordeón 2: Oraciones -->
-      <div style="border-bottom:1px solid rgba(201,168,76,0.3);">
-        <button onclick="toggleAcc('acc2')" style="width:100%;padding:22px 32px;background:transparent;border:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;text-align:left;">
-          <div style="display:flex;align-items:center;gap:16px;">
-            <span style="font-family:'Cinzel',serif;font-size:0.7rem;color:#c9a84c;">02</span>
-            <span style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#4a0a1a;font-weight:600;">Las Oraciones de Fátima</span>
-          </div>
-          <span id="acc2-icon" style="font-size:1.4rem;color:#c9a84c;transition:transform 0.3s;">+</span>
-        </button>
-        <div id="acc2" style="display:none;padding:0 32px 28px;">
-
-          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#4a0a1a;margin:0 0 20px;">Oraciones del Ángel</h4>
-
-          <div style="background:#f9f5ee;padding:20px 24px;margin-bottom:16px;border-left:3px solid #c9a84c;">
-            <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;margin-bottom:10px;">ORACIÓN DE FE</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;line-height:1.85;color:#4a0a1a;margin:0;">«Dios mío, yo creo, adoro, espero y os amo. Os pido perdón por los que no creen, no adoran, no esperan y no os aman.»</p>
-          </div>
-
-          <div style="background:#f9f5ee;padding:20px 24px;margin-bottom:28px;border-left:3px solid #c9a84c;">
-            <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;margin-bottom:10px;">ORACIÓN DE REPARACIÓN</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;line-height:1.85;color:#4a0a1a;margin:0;">«Santísima Trinidad, Padre, Hijo y Espíritu Santo, os adoro profundamente y os ofrezco el preciosísimo Cuerpo, Sangre, Alma y Divinidad de Jesucristo, presente en todos los sagrarios de la tierra, en reparación de los ultrajes, sacrilegios e indiferencias con que Él mismo es ofendido. Y por los méritos infinitos de su Santísimo Corazón Inmaculado de María, os pido la conversión de los pobres pecadores.»</p>
-          </div>
-
-          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#4a0a1a;margin:0 0 20px;">Oraciones de Nuestra Señora</h4>
-
-          <div style="background:#f9f5ee;padding:20px 24px;margin-bottom:16px;border-left:3px solid #c9a84c;">
-            <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;margin-bottom:10px;">ORACIÓN DEL SACRIFICIO</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:#555;line-height:1.7;margin:0 0 10px;">La Hermana Lucía cuenta en la 4.ª Memoria que Nuestra Señora, en la aparición del 13 de julio de 1917, les recomendó:</p>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;line-height:1.85;color:#4a0a1a;margin:0;">«Sacrificaos por los pecadores, y decid muchas veces, en especial cuando hagáis algún sacrificio: ¡Oh Jesús, es por vuestro amor, por la conversión de los pecadores y en reparación por los pecados cometidos contra el Inmaculado Corazón de María!»</p>
-          </div>
-
-          <div style="background:#f9f5ee;padding:20px 24px;margin-bottom:28px;border-left:3px solid #c9a84c;">
-            <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;margin-bottom:10px;">JACULATORIA DEL ROSARIO</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:#555;line-height:1.7;margin:0 0 10px;">En la misma aparición, Nuestra Señora pidió que se rece al final de cada misterio del Rosario:</p>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;line-height:1.85;color:#4a0a1a;margin:0;">«¡Oh Jesús mío, perdónanos, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas!»</p>
-          </div>
-
-          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#4a0a1a;margin:0 0 20px;">Consagración al Corazón Inmaculado de María</h4>
-
-          <div style="background:#f9f5ee;padding:20px 24px;border-left:3px solid #c9a84c;">
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;line-height:1.9;color:#4a0a1a;margin:0;">«Virgen María, Madre de Dios y Madre nuestra, a vuestro Corazón Inmaculado nos consagramos, en acto de entrega total al Señor. Por Vos seremos llevados a Cristo, y por Él y con Él seremos llevados a Dios Padre. Caminaremos a la luz de la fe, y haremos todo para que el mundo crea que Jesucristo es el Enviado del Padre. Con Él queremos llevar el Amor y la Salvación hasta los confines del mundo. Bajo la maternal protección de vuestro Corazón Inmaculado, seremos un solo pueblo con Cristo. Seremos testimonio de su Resurrección. Por Él seremos llevados al Padre, para gloria de la Santísima Trinidad, a quien adoramos, alabamos y bendecimos. Amén.»</p>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Acordeón 3: El Rosario -->
-      <div style="border-bottom:1px solid rgba(201,168,76,0.3);">
-        <button onclick="toggleAcc('acc3')" style="width:100%;padding:22px 32px;background:transparent;border:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;text-align:left;">
-          <div style="display:flex;align-items:center;gap:16px;">
-            <span style="font-family:'Cinzel',serif;font-size:0.7rem;color:#c9a84c;">03</span>
-            <span style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#4a0a1a;font-weight:600;">El Rosario</span>
-          </div>
-          <span id="acc3-icon" style="font-size:1.4rem;color:#c9a84c;transition:transform 0.3s;">+</span>
-        </button>
-        <div id="acc3" style="display:none;padding:0 32px 28px;">
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;">En todas sus apariciones, Nuestra Señora recomendó insistentemente el rezo del Rosario. En la primera aparición llevaba en la mano un rosario de cuentas blancas brillantes. En la última se identificó expresamente como «Nuestra Señora del Rosario».</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;">El Rosario es la oración mariana por excelencia: meditación contemplativa de los misterios de Cristo acompañada de la intercesión de María. La Virgen prometió que quienes rezaran el Rosario cada día recibirían gracias especiales a la hora de la muerte.</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;font-style:italic;border-left:3px solid #c9a84c;padding-left:16px;">"Rezad, rezad mucho el Rosario." — Nuestra Señora en cada una de las apariciones</p>
-        </div>
-      </div>
-
-      <!-- Acordeón 4: Los Cinco Primeros Sábados -->
-      <div style="border-bottom:1px solid rgba(201,168,76,0.3);">
-        <button onclick="toggleAcc('acc4')" style="width:100%;padding:22px 32px;background:transparent;border:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;text-align:left;">
-          <div style="display:flex;align-items:center;gap:16px;">
-            <span style="font-family:'Cinzel',serif;font-size:0.7rem;color:#c9a84c;">04</span>
-            <span style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#4a0a1a;font-weight:600;">Los Cinco Primeros Sábados</span>
-          </div>
-          <span id="acc4-icon" style="font-size:1.4rem;color:#c9a84c;transition:transform 0.3s;">+</span>
-        </button>
-        <div id="acc4" style="display:none;padding:0 32px 28px;">
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;">El 10 de diciembre de 1925, la Virgen se apareció a Sor Lucía en Pontevedra y le pidió la práctica de los Cinco Primeros Sábados en reparación por los pecados cometidos contra su Corazón Inmaculado.</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:16px;">La práctica consiste en, durante cinco primeros sábados de mes consecutivos:</p>
-          <ul style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:2;color:#1a1a1a;padding-left:24px;margin-bottom:16px;">
-            <li>Confesarse (puede ser los días anteriores, con la intención de reparación)</li>
-            <li>Recibir la Sagrada Comunión</li>
-            <li>Rezar cinco decenas del Rosario</li>
-            <li>Hacerle compañía durante quince minutos meditando los misterios del Rosario</li>
-          </ul>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;font-style:italic;border-left:3px solid #c9a84c;padding-left:16px;">"Mira, hija mía, mi Corazón rodeado de espinas con que los hombres ingratos le clavan a cada momento, sin que haya nadie que haga acto de reparación para quitárselas." — Nuestra Señora a Sor Lucía, 1925</p>
-        </div>
-      </div>
-
-      <!-- Acordeón 5: El Secreto -->
-      <div>
-        <button onclick="toggleAcc('acc5')" style="width:100%;padding:22px 32px;background:transparent;border:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;text-align:left;">
-          <div style="display:flex;align-items:center;gap:16px;">
-            <span style="font-family:'Cinzel',serif;font-size:0.7rem;color:#c9a84c;">05</span>
-            <span style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#4a0a1a;font-weight:600;">El Secreto de Fátima</span>
-          </div>
-          <span id="acc5-icon" style="font-size:1.4rem;color:#c9a84c;transition:transform 0.3s;">+</span>
-        </button>
-        <div id="acc5" style="display:none;padding:0 32px 28px;">
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;">El 13 de julio de 1917 Nuestra Señora confió a los videntes el gran Secreto de Fátima, compuesto de tres partes.</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;"><strong>Primera parte:</strong> La visión del infierno. Los videntes contemplaron un mar de fuego y demonios y almas. La Virgen explicó que Dios quería que los hombres conocieran este misterio para evitar el pecado.</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;margin-bottom:14px;"><strong>Segunda parte:</strong> La devoción al Corazón Inmaculado de María como medio de salvación. La petición de la consagración de Rusia y la práctica de los Cinco Primeros Sábados. La promesa de que, si se escuchaba, Rusia se convertiría y habría paz.</p>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;line-height:1.9;color:#1a1a1a;"><strong>Tercera parte:</strong> Revelada al público en el año 2000 por la Santa Sede. Describe una visión de un obispo vestido de blanco que cae en tierra muerto, junto a otros mártires. El Papa Juan Pablo II, superviviente del atentado de 1981, la interpretó como referida a los sufrimientos de la Iglesia en el siglo XX.</p>
-        </div>
-      </div>
-
-    </div><!-- fin acordeón -->
-
-    <script>
-      function toggleAcc(id) {
-        var content = document.getElementById(id);
-        var icon = document.getElementById(id+'-icon');
-        var isOpen = content.style.display === 'block';
-        content.style.display = isOpen ? 'none' : 'block';
-        if(icon) icon.textContent = isOpen ? '+' : '−';
-      }
-    </script>
-  </div>
-</section>
-
-<!-- ===================== CAPILLA EN DIRECTO ===================== -->
-<section id="directo" style="background:linear-gradient(135deg,#4a0a1a,#2a0510);padding:80px 0;">
-  <div style="max-width:900px;margin:0 auto;padding:0 24px;text-align:center;">
-    <div style="margin-bottom:48px;">
-      <span style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;display:block;margin-bottom:12px;">Fátima, Portugal</span>
-      <h2 style="font-family:'Playfair Display',serif;font-size:2.4rem;color:#f5f0e8;margin-bottom:16px;">Capilla de Fátima en Directo</h2>
-      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:20px;">
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-        <div style="width:6px;height:6px;background:#c9a84c;transform:rotate(45deg);"></div>
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-      </div>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:rgba(245,240,232,1);font-style:italic;line-height:1.8;">Conéctate en cualquier momento con el Santuario de Fátima,<br>corazón espiritual de nuestra devoción.</p>
-    </div>
-
-    <!-- Botón único -->
-    <a href="http://live.worldfatima.com/es/" target="_blank" rel="noopener"
-       style="display:inline-flex;align-items:center;gap:14px;background:rgba(201,168,76,0.12);border:2px solid #c9a84c;padding:22px 48px;text-decoration:none;transition:background 0.3s;cursor:pointer;">
-      <span style="display:inline-block;width:12px;height:12px;background:#e53935;border-radius:50%;box-shadow:0 0 0 4px rgba(229,57,53,0.3);animation:pulse-red 1.5s infinite;"></span>
-      <span style="font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;">Ver Capilla en Directo</span>
-    </a>
-
-    <p style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,0.9);margin-top:20px;font-style:italic;">
-      Abre la transmisión oficial del Santuario de Fátima — worldfatima.com
-    </p>
-
-    <style>
-      @keyframes pulse-red {
-        0%, 100% { box-shadow: 0 0 0 4px rgba(229,57,53,0.3); }
-        50% { box-shadow: 0 0 0 8px rgba(229,57,53,0.1); }
-      }
-    </style>
-  </div>
-</section>
-
-<!-- ===================== GALERÍA ===================== -->
-<!-- ===================== CHARLAS ===================== -->
-<!-- ===================== ROSARIO DE LA AURORA ===================== -->
-<!-- ===================== ÚNETE ===================== -->
-
-<!-- ===================== ACCESOS DIRECTOS A SECCIONES ===================== -->
-<section id="accesos" style="background:linear-gradient(180deg,#f0e8d5 0%,#faf7ee 100%);padding:80px 0;">
-  <div style="max-width:1100px;margin:0 auto;padding:0 24px;">
-
-    <div style="text-align:center;margin-bottom:52px;">
-      <span style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;display:block;margin-bottom:12px;">Descubre más</span>
-      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:600;color:#4a0a1a;line-height:1.2;margin-bottom:16px;">Nuestras Secciones</h2>
-      <div style="display:flex;align-items:center;justify-content:center;gap:12px;">
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-        <div style="width:6px;height:6px;background:#c9a84c;transform:rotate(45deg);"></div>
-        <div style="width:60px;height:1px;background:#c9a84c;"></div>
-      </div>
-    </div>
-
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;">
-
-      <!-- Reflexiones -->
-      <a href="reflexiones.html" style="text-decoration:none;display:block;background:#fff;border-top:3px solid #c9a84c;padding:32px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);transition:transform 0.3s,box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(0,0,0,0.06)'">
-        <div style="font-size:1.8rem;margin-bottom:16px;">✍️</div>
-        <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:10px;">Espiritualidad</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#4a0a1a;margin-bottom:12px;line-height:1.3;">Reflexiones</h3>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;color:#3a2216;line-height:1.7;font-style:italic;margin-bottom:16px;">Textos de formación y meditación espiritual para crecer en la fe y en el espíritu del mensaje de Fátima.</p>
-        <span style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;border-bottom:1px solid #c9a84c;padding-bottom:2px;">Leer más →</span>
-      </a>
-
-      <!-- Galería -->
-      <a href="galeria.html" style="text-decoration:none;display:block;background:#fff;border-top:3px solid #c9a84c;padding:32px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);transition:transform 0.3s,box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(0,0,0,0.06)'">
-        <div style="font-size:1.8rem;margin-bottom:16px;">📷</div>
-        <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:10px;">Imágenes</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#4a0a1a;margin-bottom:12px;line-height:1.3;">Galería de Fotos</h3>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;color:#3a2216;line-height:1.7;font-style:italic;margin-bottom:16px;">Momentos compartidos en oración, procesiones y encuentros de nuestra comunidad mariana en Mallorca.</p>
-        <span style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;border-bottom:1px solid #c9a84c;padding-bottom:2px;">Ver galería →</span>
-      </a>
-
-      <!-- Canciones -->
-      <a href="canciones.html" style="text-decoration:none;display:block;background:#fff;border-top:3px solid #c9a84c;padding:32px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);transition:transform 0.3s,box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(0,0,0,0.06)'">
-        <div style="font-size:1.8rem;margin-bottom:16px;">🎵</div>
-        <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:10px;">Música Mariana</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#4a0a1a;margin-bottom:12px;line-height:1.3;">Nuestras Canciones</h3>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;color:#3a2216;line-height:1.7;font-style:italic;margin-bottom:16px;">Cánticos y música de devoción mariana que acompañan nuestra oración y nuestras celebraciones.</p>
-        <span style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;border-bottom:1px solid #c9a84c;padding-bottom:2px;">Escuchar →</span>
-      </a>
-
-      <!-- Noticias -->
-      <a href="noticias.html" style="text-decoration:none;display:block;background:#fff;border-top:3px solid #c9a84c;padding:32px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);transition:transform 0.3s,box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(0,0,0,0.06)'">
-        <div style="font-size:1.8rem;margin-bottom:16px;">📰</div>
-        <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:10px;">Comunidad</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#4a0a1a;margin-bottom:12px;line-height:1.3;">Noticias y Actividades</h3>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;color:#3a2216;line-height:1.7;font-style:italic;margin-bottom:16px;">¿Sientes la llamada a entregarte más a María? Descubre cómo realizar tu Consagración a Jesús por María y forma parte de nuestra familia del Apostolado.</p>
-        <span style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;border-bottom:1px solid #c9a84c;padding-bottom:2px;">Ver noticias →</span>
-      </a>
-
-      <!-- Rosario de la Aurora -->
-      <a href="rosario-aurora.html" style="text-decoration:none;display:block;background:#fff;border-top:3px solid #c9a84c;padding:32px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);transition:transform 0.3s,box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(0,0,0,0.06)'">
-        <div style="font-size:1.8rem;margin-bottom:16px;">🌅</div>
-        <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:10px;">Devoción Mariana</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#4a0a1a;margin-bottom:12px;line-height:1.3;">Rosario de la Aurora</h3>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;color:#3a2216;line-height:1.7;font-style:italic;margin-bottom:16px;">Antigua tradición mariana de rezar el Rosario al amanecer, ofreciendo a Dios las primicias del día.</p>
-        <span style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;border-bottom:1px solid #c9a84c;padding-bottom:2px;">Descubrir →</span>
-      </a>
-
-      <!-- Enlaces -->
-      <a href="enlaces.html" style="text-decoration:none;display:block;background:#fff;border-top:3px solid #c9a84c;padding:32px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);transition:transform 0.3s,box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(0,0,0,0.06)'">
-        <div style="font-size:1.8rem;margin-bottom:16px;">🔗</div>
-        <div style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:10px;">Recursos</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#4a0a1a;margin-bottom:12px;line-height:1.3;">Enlaces de Interés</h3>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;color:#3a2216;line-height:1.7;font-style:italic;margin-bottom:16px;">Recursos espirituales, webs del Apostolado Mundial, Fátima en directo y otros enlaces de devoción mariana.</p>
-        <span style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;border-bottom:1px solid #c9a84c;padding-bottom:2px;">Ver enlaces →</span>
-      </a>
-
-    </div>
-
-    <!-- Responsive mobile -->
-    <style>
-      @media (max-width: 768px) {
-        #accesos div[style*="grid-template-columns:repeat(3"] {
-          grid-template-columns: 1fr !important;
-        }
-      }
-      @media (min-width: 769px) and (max-width: 1024px) {
-        #accesos div[style*="grid-template-columns:repeat(3"] {
-          grid-template-columns: repeat(2,1fr) !important;
-        }
-      }
-    </style>
-
-  </div>
-</section>
-
-<!-- ===================== FORMACIÓN ONLINE ===================== -->
-<section id="formacion" style="background:#f9f5ee;padding:80px 0;">
-  <div style="max-width:1100px;margin:0 auto;padding:0 24px;">
-    <div style="text-align:center;margin-bottom:48px;">
-      <span style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.25em;color:#c9a84c;text-transform:uppercase;">Apostolado</span>
-      <h2 style="font-family:'Playfair Display',serif;font-size:2.2rem;color:#4a0a1a;margin:12px 0;">Formación Online</h2>
-      <div style="display:flex;align-items:center;gap:12px;justify-content:center;margin-top:8px;">
-        <div style="width:80px;height:1px;background:linear-gradient(to right,transparent,#c9a84c);"></div>
-        <div style="width:8px;height:8px;background:#c9a84c;transform:rotate(45deg);"></div>
-        <div style="width:80px;height:1px;background:linear-gradient(to left,transparent,#c9a84c);"></div>
-      </div>
-    </div>
-        <!-- NOTICIA DESTACADA: Formación Online -->
-    <div style="margin-bottom:40px;">
-      <div class="card-granate" style="background:linear-gradient(135deg,#4a0a1a,#7a1a2e);padding:36px 32px;position:relative;overflow:hidden;">
-        <!-- Decoración -->
-        <div style="position:absolute;top:-30px;right:-30px;width:120px;height:120px;background:rgba(201,168,76,0.08);border-radius:50%;"></div>
-        <div style="position:absolute;bottom:-20px;left:-20px;width:80px;height:80px;background:rgba(201,168,76,0.06);border-radius:50%;"></div>
-
-        <!-- Etiqueta -->
-        <div style="display:inline-block;background:#c9a84c;color:#4a0a1a;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;padding:6px 14px;margin-bottom:20px;font-weight:700;">
-          ✦ Novedad
-        </div>
-
-        <!-- Título -->
-        <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.3rem,4vw,1.8rem);color:#f5f0e8;margin:0 0 16px;line-height:1.2;">
-          Formación Online
-        </h3>
-
-        <!-- Separador dorado -->
-        <div style="width:60px;height:2px;background:#c9a84c;margin-bottom:20px;"></div>
-
-        <!-- Texto -->
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:rgba(245,240,232,0.9);line-height:1.8;margin:0 0 12px;">
-          El Apostolado Mundial de Fátima — Delegación de Mallorca ofrece <strong style="color:#c9a84c;">formación online de Formación Laical</strong> y de la <strong style="color:#c9a84c;">Consagración</strong>.
-        </p>
-
-
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:rgba(245,240,232,0.75);line-height:1.8;margin:0;">
-          Una oportunidad única para profundizar en tu fe desde cualquier lugar. Únete a nuestra comunidad de formación espiritual.
-        </p>
-
-        <!-- Botón contacto -->
-        <div style="margin-top:24px;">
-          <a href="#unete" style="display:inline-block;background:#c9a84c;color:#4a0a1a;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;padding:12px 28px;text-decoration:none;font-weight:700;">
-            Más información →
-          </a>
-        </div>
-      </div>
-    </div>
-
-
-
-  </div>
-</section>
-<!-- Tarjeta Nuevo Curso Cristología -->
-<section style="background:#f5f0e8;padding:32px 24px;">
-  <div style="max-width:900px;margin:0 auto;">
-    <a href="noticias.html#curso-cristologia" style="text-decoration:none;display:block;">
-      <div style="background:linear-gradient(135deg,#4a0f1c,#6b1a2a);border-left:6px solid #c9a84c;padding:24px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(74,10,26,0.25);"
-           onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 8px 30px rgba(74,10,26,0.35)'"
-           onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(74,10,26,0.25)'">
-        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
-          <!-- Badge NUEVO animado -->
-          <span style="background:#c9a84c;color:#1a0508;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;padding:7px 16px;font-weight:700;flex-shrink:0;animation:pulse 2s infinite;">✦ NUEVO</span>
-          <div>
-            <div style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;margin-bottom:5px;">Formación Online · Gratuito</div>
-            <div style="font-family:'Playfair Display',serif;font-size:1.3rem;color:#f5f0e8;font-weight:700;line-height:1.2;">Curso Online de Cristología</div>
-            <div style="font-family:'Cormorant Garamond',serif;font-size:1rem;color:rgba(245,240,232,0.75);font-style:italic;margin-top:4px;">Martes, 14 de abril · 21:20 h · 20 semanas</div>
-          </div>
-        </div>
-        <div style="background:#c9a84c;color:#1a0508;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;padding:12px 22px;font-weight:700;flex-shrink:0;white-space:nowrap;">
-          Más información →
-        </div>
-      </div>
-    </a>
-  </div>
-</section>
-<!-- FIN Tarjeta Cristología -->
-
-<section id="unete" style="background:linear-gradient(135deg,#4a0a1a,#7a1a2e);padding:80px 0;">
-  <div style="max-width:1100px;margin:0 auto;padding:0 24px;">
-    <div style="text-align:center;margin-bottom:48px;">
-      <span style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.25em;color:#c9a84c;text-transform:uppercase;">Comunidad</span>
-      <h2 style="font-family:'Playfair Display',serif;font-size:2.2rem;color:#f5f0e8;margin:12px 0 0;">Únete a la Delegación de Mallorca</h2>
-    </div>
-
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;">
-
-      <!-- Columna izquierda: información -->
-      <div style="color:#f5f0e8;">
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:#c9a84c;margin-bottom:20px;">¿Por qué unirte?</h3>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.9;margin-bottom:24px;color:rgba(245,240,232,1);">El Apostolado Mundial de Fátima es una asociación pública de fieles que responde a la petición de Nuestra Señora: rezar, hacer penitencia y vivir el mensaje de Fátima en el día a día.</p>
-
-        <div style="margin-bottom:20px;display:flex;gap:14px;">
-          <div style="color:#c9a84c;font-size:1.3rem;margin-top:3px;">✦</div>
-          <div>
-            <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;margin-bottom:4px;">Oración</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(245,240,232,1);">Rezar el Rosario diariamente y practicar los Cinco Primeros Sábados en comunidad.</p>
-          </div>
-        </div>
-
-        <div style="margin-bottom:20px;display:flex;gap:14px;">
-          <div style="color:#c9a84c;font-size:1.3rem;margin-top:3px;">✦</div>
-          <div>
-            <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;margin-bottom:4px;">Comunidad</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(245,240,232,1);">Noticias, retiros y encuentros para profundizar en el mensaje de Fátima y la fe católica.</p>
-          </div>
-        </div>
-
-        <div style="margin-bottom:20px;display:flex;gap:14px;">
-          <div style="color:#c9a84c;font-size:1.3rem;margin-top:3px;">✦</div>
-          <div>
-            <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;margin-bottom:4px;">Evangelización</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(245,240,232,1);">Difundir el mensaje de Fátima en Mallorca, colaborando con Lazos de Amor Mariano y el Rosario de la Aurora.</p>
-          </div>
-        </div>
-
-        <div style="display:flex;gap:14px;">
-          <div style="color:#c9a84c;font-size:1.3rem;margin-top:3px;">✦</div>
-          <div>
-            <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:#c9a84c;text-transform:uppercase;margin-bottom:4px;">Requisito</div>
-            <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(245,240,232,1);">Ser residente en Mallorca y tener deseo sincero de vivir y difundir el mensaje de Nuestra Señora de Fátima.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Columna derecha: formulario -->
-      <div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:#c9a84c;margin-bottom:20px;">Solicita tu ingreso</h3>
-        <form action="https://formspree.io/f/mojkwdqb" method="POST" style="display:flex;flex-direction:column;gap:14px;">
-          <input type="text" name="nombre" placeholder="Nombre completo *" required style="padding:14px 18px;border:1px solid rgba(201,168,76,0.4);background:rgba(255,255,255,0.08);color:#f5f0e8;font-family:'Cormorant Garamond',serif;font-size:1rem;outline:none;">
-          <input type="email" name="email" placeholder="Correo electrónico *" required style="padding:14px 18px;border:1px solid rgba(201,168,76,0.4);background:rgba(255,255,255,0.08);color:#f5f0e8;font-family:'Cormorant Garamond',serif;font-size:1rem;outline:none;">
-          <input type="tel" name="telefono" placeholder="Teléfono" style="padding:14px 18px;border:1px solid rgba(201,168,76,0.4);background:rgba(255,255,255,0.08);color:#f5f0e8;font-family:'Cormorant Garamond',serif;font-size:1rem;outline:none;">
-          <textarea name="mensaje" placeholder="¿Por qué quieres unirte al Apostolado?" rows="4" style="padding:14px 18px;border:1px solid rgba(201,168,76,0.4);background:rgba(255,255,255,0.08);color:#f5f0e8;font-family:'Cormorant Garamond',serif;font-size:1rem;outline:none;resize:vertical;"></textarea>
-          <input type="hidden" name="_subject" value="Nueva solicitud de ingreso — Apostolado de Fátima Mallorca">
-          <input type="hidden" name="_next" value="">
-          <button type="submit" style="padding:16px;background:#c9a84c;color:#4a0a1a;font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;border:none;cursor:pointer;font-weight:700;">
-            Enviar solicitud
-          </button>
-          <p style="font-family:'Cormorant Garamond',serif;font-size:0.88rem;color:rgba(245,240,232,0.5);text-align:center;font-style:italic;">
-            Recibirás una respuesta en <span data-em></span>
-          </p>
-        </form>
-      </div>
-
-    </div><!-- fin grid -->
-  </div>
-
-  <style>
-    @media(max-width:768px) {
-      #unete .grid-dos-col { grid-template-columns: 1fr !important; }
-    }
-  </style>
-
-  
-</section>
 
 <!-- ===================== FOOTER ===================== -->
 
@@ -3158,18 +2674,15 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
         <div>
           <div style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;margin-bottom:16px;">Secciones</div>
           <div style="display:flex;flex-direction:column;gap:10px;">
-            <a href="#inicio" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Inicio</a>
-            <a href="#bienvenida" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Bienvenida</a>
-            <a href="cursos.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Cursos</a>
+            <a href="index.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Inicio</a>
             <a href="reflexiones.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Reflexiones</a>
             <a href="hemeroteca.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Hemeroteca</a>
             <a href="videos.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Vídeos</a>
-            <a href="intenciones.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Intenciones</a>
-            <a href="organigrama.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Organigrama</a>
-            <a href="galeria.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Galería</a>
-            <a href="canciones.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Canciones</a>
-            <a href="#unete" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Únete</a>
-            <a href="rosario-aurora.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Rosario de la Aurora</a>
+            <a href="cursos.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Cursos</a>
+            <a href="#proximas-actividades" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Oración</a>
+            <a href="fatima.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Fátima</a>
+            <a href="nosotros.html" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Nosotros</a>
+            <a href="nosotros.html#unete" style="font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:rgba(245,240,232,1);text-decoration:none;">Únete</a>
           </div>
         </div>
 
@@ -3383,4 +2896,23 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <script src="reflexion-actual.js" defer></script>
 <script src="web.js" defer></script>
+
+<script>
+/* Menú agrupado: en móvil, tocar un apartado abre sus opciones */
+(function(){
+  var mq=window.matchMedia('(max-width:1024px)');
+  document.querySelectorAll('#main-nav.m2 > li.m2-has > a.m2-top').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(!mq.matches) return;
+      e.preventDefault();
+      var li=a.parentNode, abierto=li.classList.contains('m2-open');
+      document.querySelectorAll('#main-nav.m2 > li.m2-open').forEach(function(x){x.classList.remove('m2-open');});
+      if(!abierto) li.classList.add('m2-open');
+    });
+  });
+  document.querySelectorAll('#main-nav.m2 ul.m2-sub a').forEach(function(a){
+    a.addEventListener('click',function(){var c=document.getElementById('nav-check'); if(c) c.checked=false;});
+  });
+})();
+</script>
 </body></html>
