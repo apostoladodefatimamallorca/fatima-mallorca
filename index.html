@@ -2258,6 +2258,8 @@ body{-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;text-rendering:opt
 #quienes-somos .p2-enl a{color:#fff;font-weight:600;background:rgba(255,255,255,.07);border-color:rgba(224,191,99,.7)}
 #ultimo-video span{color:#f6dc8f !important;font-weight:700}
 .p2-txt{font-weight:500}
+#inicio .hero-todos{font-family:'Cormorant Garamond',Georgia,serif !important;font-style:italic !important;font-size:1.5rem !important;font-weight:700 !important;letter-spacing:0 !important;text-transform:none !important;color:#f6dc8f !important;margin:4px auto 14px !important;max-width:560px;line-height:1.35 !important;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+@media (max-width:768px){#inicio .hero-todos{font-size:1.32rem !important;margin:2px auto 10px !important}#inicio .hero-todos,#inicio .hero-lema,#inicio .hero-subtitle{text-align:center !important}}
 /* ===== PORTADA COMPACTA ===== */
 #inicio.hero{min-height:auto !important;padding:46px 0 54px}
 #inicio .hero-content{gap:44px !important}
@@ -2440,6 +2442,7 @@ header nav ul#main-nav.m2 ul.m2-sub a:hover{background:rgba(201,168,76,.16);colo
     <div style="font-family:'Cinzel',serif;font-size:1.3rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;opacity:1;text-shadow:0 2px 8px rgba(0,0,0,0.4);">Apostolado Mundial de Fátima</div>
     <h1 style="font-family:'Cinzel',serif;font-size:clamp(2.2rem,6vw,4.2rem);font-weight:700;color:var(--gold-light);letter-spacing:0.1em;text-shadow:0 2px 20px rgba(0,0,0,0.5);margin-bottom:14px;line-height:1.1;">Delegación de Mallorca</h1>
     <p class="hero-subtitle">Todos unidos en la oración</p>
+    <p class="hero-todos">Desde Mallorca, para todos los que quieran vivir el Mensaje de Fátima</p>
     <p class="hero-lema">Rezamos con María por la paz y la conversión del mundo, como Ella pidió en Fátima.</p>
     <div class="hero-botones">
       <a href="reflexiones.html" class="hb hb-oro">Leer la reflexión del mes</a>
@@ -2491,14 +2494,52 @@ header nav ul#main-nav.m2 ul.m2-sub a:hover{background:rgba(201,168,76,.16);colo
 <section id="ultimo-video" style="background:linear-gradient(160deg,var(--burgundy-dark,#4a0a1a) 0%,#3A0A18 45%,#1C0508 100%);padding:64px 24px;border-top:3px solid #c9a84c;">
   <div style="text-align:center;margin-bottom:26px;">
     <span style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.28em;color:#e0bf63;text-transform:uppercase;">Nuestro canal de YouTube</span>
-    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.5rem);color:#f5f0e8;margin:10px 0 12px;line-height:1.15;">Último vídeo</h2>
+    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.5rem);color:#f5f0e8;margin:10px 0 12px;line-height:1.15;">Nuestras series de vídeos</h2>
     <div style="display:flex;align-items:center;justify-content:center;gap:12px;"><div style="width:60px;height:1px;background:#c9a84c;"></div><div style="width:6px;height:6px;background:#c9a84c;transform:rotate(45deg);"></div><div style="width:60px;height:1px;background:#c9a84c;"></div></div>
   </div>
-  <div style="max-width:380px;margin:0 auto;border:3px solid #c9a84c;box-shadow:0 8px 40px rgba(0,0,0,0.5);background:#000;">
-    <div style="position:relative;width:100%;padding-top:177.78%;">
-      <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUesxqPQLirk8LcNDaIEK_Zg" title="Último vídeo del Apostolado de Fátima Mallorca" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </div>
-  </div>
+  <div class="vc-wrap">
+  <div class="vc-row" id="vc-row"></div>
+  <div class="vc-dots" id="vc-dots"></div>
+</div>
+<style>
+.vc-wrap{max-width:1120px;margin:0 auto}
+.vc-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.vc-card{display:flex;flex-direction:column;text-decoration:none;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s,box-shadow .25s}
+.vc-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.6)}
+.vc-img{position:relative;aspect-ratio:16/9;background:#1a0508 center/cover no-repeat}
+.vc-img:after{content:"";position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23fff'/%3E%3C/svg%3E") center/26px no-repeat;border:2px solid #e0bf63}
+.vc-tag{display:inline-block;align-self:flex-start;margin:14px 16px 0;padding:4px 10px;border-radius:2px;font-family:'Cinzel',serif;font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.vc-tit{font-family:'Playfair Display',serif;font-size:1.02rem;line-height:1.3;color:#2c0a12;margin:10px 16px 16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.vc-dots{display:none}
+@media(max-width:900px){
+ .vc-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:4px 18px 10px;margin:0 -24px;scrollbar-width:none}
+ .vc-row::-webkit-scrollbar{display:none}
+ .vc-card{flex:0 0 78%;scroll-snap-align:center}
+ .vc-dots{display:flex;justify-content:center;gap:8px;margin-top:10px}
+ .vc-dots i{width:8px;height:8px;border-radius:50%;background:rgba(224,191,99,.35);transition:background .2s}
+ .vc-dots i.on{background:#e0bf63}
+}
+</style>
+<script>
+(function(){
+ var SER=[["PLOdF8J944yMw", "#7a1a2e"], ["PLGD6A4_hKdZY", "#1f4f8a"], ["PLQjylT_yuBHM", "#a07a1c"], ["PLEmNcv4nXMOQ", "#0b6b66"]], FB={"PLOdF8J944yMw": {"linea": "Para entender la fe", "videoId": "4ifLFmUfgjw", "titulo": "¿Qué es el Adviento?", "publicado": "2026-11-29T06:00:03+00:00"}, "PLGD6A4_hKdZY": {"linea": "Caminando con María", "videoId": "BQh6yxNSn_o", "titulo": "La Inmaculada Concepción, Reina de Portugal", "publicado": "2026-12-07T19:00:35+00:00"}, "PLQjylT_yuBHM": {"linea": "María, Madre de América", "videoId": "V0PqY2_J3QI", "titulo": "Virgen de Guadalupe: la tilma que sobrevivió a una bomba y lo que dice la ciencia", "publicado": "2026-12-02T04:00:00+00:00"}, "PLEmNcv4nXMOQ": {"linea": "Fe sin filtros", "videoId": "UqmUpOv4lME", "titulo": "Carlo Acutis: el santo gamer al que conquistó la Virgen de Fátima", "publicado": "2026-12-02T20:53:55+00:00"}};
+ function pinta(d){
+  var row=document.getElementById('vc-row'), dots=document.getElementById('vc-dots'); if(!row) return;
+  row.innerHTML=''; dots.innerHTML='';
+  SER.forEach(function(s){var v=d[s[0]]||FB[s[0]]; if(!v) return;
+   var a=document.createElement('a'); a.className='vc-card'; a.target='_blank'; a.rel='noopener';
+   a.href='https://www.youtube.com/watch?v='+v.videoId+'&list='+s[0];
+   a.innerHTML='<div class="vc-img" style="background-image:url(https://i.ytimg.com/vi/'+v.videoId+'/mqdefault.jpg)"></div><span class="vc-tag" style="background:'+s[1]+'"></span><div class="vc-tit"></div>';
+   a.querySelector('.vc-tag').textContent=v.linea; a.querySelector('.vc-tit').textContent=v.titulo;
+   row.appendChild(a); dots.appendChild(document.createElement('i'));});
+  var ds=dots.children; if(ds[0]) ds[0].className='on';
+  row.addEventListener('scroll',function(){var w=row.children[0]?row.children[0].offsetWidth+14:1,n=Math.round(row.scrollLeft/w);
+   for(var i=0;i<ds.length;i++) ds[i].className=i===n?'on':'';},{passive:true});
+ }
+ pinta(FB);
+ fetch('videos-latest.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d) pinta(d)}).catch(function(){});
+})();
+</script>
   <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:26px;">
     <a href="videos.html" style="display:inline-block;background:linear-gradient(135deg,#c9a84c,#e0bf63);color:#3a0812;text-decoration:none;padding:14px 32px;border-radius:50px;font-family:'Cinzel',serif;font-weight:700;font-size:0.9rem;letter-spacing:0.08em;">VER TODOS LOS VÍDEOS</a>
     <a href="https://www.youtube.com/@fatima-mallorca?sub_confirmation=1" target="_blank" rel="noopener" style="display:inline-block;background:#c4302b;color:#fff;text-decoration:none;padding:14px 32px;border-radius:50px;font-family:'Cinzel',serif;font-weight:700;font-size:0.9rem;letter-spacing:0.08em;">▶&nbsp; SUSCRÍBETE</a>
@@ -2617,14 +2658,7 @@ header nav ul#main-nav.m2 ul.m2-sub a:hover{background:rgba(201,168,76,.16);colo
 
 <!-- ===================== FOOTER ===================== -->
 
-<!-- ===== CONTADOR DE VISITAS ===== -->
-<section style="background:linear-gradient(135deg,#4a0f1c,#6b1a2a);padding:40px 24px;text-align:center;">
-  <div style="max-width:1100px;margin:0 auto;">
-    <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.3em;color:#c9a84c;text-transform:uppercase;margin-bottom:20px;">✦ Visitantes de todo el mundo</div>
-    <a href="https://info.flagcounter.com/OzsZ"><img loading="lazy" decoding="async" src="https://s01.flagcounter.com/count2/OzsZ/bg_4A0F1C/txt_C9A84C/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0" style="max-width:100%;"></a>
-  </div>
-</section>
-<!-- ===== FIN CONTADOR ===== -->
+
 
 <footer style="background:#1a0508;padding:56px 24px 0;">
   <div style="max-width:1100px;margin:0 auto;">
@@ -2901,6 +2935,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <script src="reflexion-actual.js" defer></script>
 <script src="web.js" defer></script>
+<script src="anim.js" defer></script>
 
 <script>
 /* Menú agrupado: en móvil, tocar un apartado abre sus opciones */
