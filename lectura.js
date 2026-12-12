@@ -6,6 +6,17 @@
    ================================================================ */
 window.REFLEXIONES = [
  {
+  "url": "reflexion-laus.html",
+  "img": "b025d6918538.jpg",
+  "meta": "Diciembre de 2026 · José Francisco",
+  "tit": "Nuestra Señora del Laus: la Virgen que pidió un refugio para los pecadores",
+  "ext": "Hay santuarios marianos que todo el mundo conoce: Lourdes, Fátima, Guadalupe. Y hay otros, igual de hermosos, que han permanecido casi escon…",
+  "temas": [
+   "virgen"
+  ],
+  "min": 9
+ },
+ {
   "url": "reflexion-inmaculada.html",
   "img": "4462c0f63f87.jpg",
   "meta": "Diciembre de 2026 · José Francisco",
