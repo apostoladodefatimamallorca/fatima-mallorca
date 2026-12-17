@@ -7,14 +7,14 @@
    · el aviso al final de cada artículo antiguo.
    ================================================================ */
 window.REFLEXION_ACTUAL = {
-  url:       "reflexion-laus.html",
-  titulo:    "Nuestra Señora del Laus: la Virgen que pidió un refugio para los pecadores",
-  subtitulo: "Apariciones de Nuestra Señora del Laus · 1664–1718",
-  autor:     "José Francisco",
+  url:       "reflexion-navidad-2026.html",
+  titulo:    "Entre la luz y la espera: el latido de la Navidad",
+  subtitulo: "Adviento y Navidad · De Belén a nuestros hogares",
+  autor:     "Ana Sonia Gutiérrez Diplan",
   fecha:     "Diciembre de 2026",
-  publicada: "2026-12-13",          /* año-mes-día: durante 15 días sale el distintivo «Nueva» */
-  minutos:   9,                     /* minutos de lectura */
-  imagen:    "b025d6918538.jpg",
-  alt:       "Benoîte Rencurel ofrece pan a la Virgen en la gruta del Vallon des Fours",
-  extracto:  "Hay santuarios marianos que todo el mundo conoce: Lourdes, Fátima, Guadalupe. Y hay otros, igual de hermosos, que han permanecido casi escondidos durante siglos."
+  publicada: "2026-12-17",          /* año-mes-día: durante 15 días sale el distintivo «Nueva» */
+  minutos:   35,                    /* minutos de lectura */
+  imagen:    "53d1e2e77500.jpg",
+  alt:       "María y José junto al Niño Jesús recién nacido en el portal de Belén",
+  extracto:  "Cada año, cuando llega diciembre, el mundo parece acelerarse. Sin embargo, en el corazón mismo de este tiempo late una paradoja en silencio que conmueve: mientras nosotros corremos, Dios se abaja y se hace Niño en Belén."
 };
