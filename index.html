@@ -2431,17 +2431,44 @@ header nav ul#main-nav.m2 ul.m2-sub a:hover{background:rgba(201,168,76,.16);colo
 
 
 <!-- ===================== ANIVERSARIO 50 AÑOS ===================== -->
-<section id="aniversario" style="background:radial-gradient(ellipse at center,#6b1a2a 0%,#4a0a1a 55%,#2a0610 100%);border-bottom:3px solid #c9a84c;padding:38px 22px 40px;text-align:center;position:relative;overflow:hidden;">
-  <div style="max-width:860px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;">
-    <div style="flex:0 0 auto;text-align:center;">
-      <div style="font-family:'Cinzel',serif;font-weight:700;font-size:clamp(5rem,16vw,8.5rem);line-height:0.9;background:linear-gradient(180deg,#f6e3a1 0%,#c9a84c 55%,#9c7a2a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px rgba(201,168,76,0.25);">50</div>
-      <div style="font-family:'Cinzel',serif;font-size:0.8rem;letter-spacing:0.45em;color:#c9a84c;margin-top:6px;">AÑOS</div>
-    </div>
-    <div style="flex:1 1 340px;max-width:520px;text-align:left;">
-      <div style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.28em;color:#c9a84c;text-transform:uppercase;margin-bottom:10px;">✦ 1975 · 2027 ✦ Aniversario de la Delegación</div>
-      <h2 style="font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(1.6rem,4.5vw,2.3rem);color:#faf6ee;line-height:1.2;margin:0 0 12px;">Más de medio siglo con María</h2>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;line-height:1.6;color:rgba(250,246,238,0.9);margin:0;">Desde 1975, la Delegación de Mallorca del Apostolado Mundial de Fátima difunde en la isla el Mensaje que la Virgen confió a tres niños: oración, conversión y consagración a su Inmaculado Corazón, el camino que nos lleva a Jesús. <strong style="color:#f0d98a;font-weight:600;">Este año 2027 celebraremos nuestros 50 años.</strong> ¡Gracias, Madre!</p>
-    </div>
+<style>
+#aniversario{position:relative;overflow:hidden;text-align:center;padding:56px 22px 60px;background:#1f040c;border-bottom:4px solid #c9a84c;border-top:1px solid rgba(201,168,76,.5)}
+#aniversario .an-rays{position:absolute;inset:-60%;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(201,168,76,.13) 0deg 6deg,transparent 6deg 18deg);animation:anSpin 90s linear infinite;pointer-events:none}
+#aniversario .an-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(107,26,42,.55) 0%,rgba(74,10,26,.92) 45%,#1f040c 80%);pointer-events:none}
+#aniversario .an-in{position:relative;max-width:900px;margin:0 auto}
+#aniversario .an-top{font-family:'Cinzel',serif;font-size:.78rem;letter-spacing:.42em;color:#e8c96a;text-transform:uppercase}
+#aniversario .an-orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px auto 6px;color:#c9a84c}
+#aniversario .an-orn span{display:block;width:90px;height:1px;background:linear-gradient(90deg,transparent,#c9a84c,transparent)}
+#aniversario .an-num{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(7rem,26vw,13rem);line-height:.88;margin:4px 0 0;background:linear-gradient(100deg,#9c7a2a 0%,#f8e7a8 25%,#c9a84c 45%,#fff4c8 55%,#c9a84c 70%,#8a6a22 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 24px rgba(201,168,76,.35));animation:anShine 6s ease-in-out infinite}
+#aniversario .an-anos{display:inline-block;font-family:'Cinzel',serif;font-size:clamp(1rem,3vw,1.35rem);letter-spacing:.6em;padding:8px 10px 8px 22px;color:#1f040c;background:linear-gradient(90deg,#b8973a,#f0d98a,#b8973a);margin-top:6px;box-shadow:0 4px 18px rgba(0,0,0,.4)}
+#aniversario h2{font-family:'Playfair Display',serif;font-weight:400;font-style:italic;font-size:clamp(1.9rem,5.5vw,3rem);color:#faf6ee;margin:26px 0 8px;line-height:1.15;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+#aniversario .an-years{font-family:'Cinzel',serif;font-size:1.05rem;letter-spacing:.35em;color:#e8c96a;margin-bottom:18px}
+#aniversario p{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2.6vw,1.28rem);line-height:1.65;color:rgba(250,246,238,.92);max-width:680px;margin:0 auto}
+#aniversario p strong{color:#f4dc8f;font-weight:700}
+#aniversario .an-logo{width:78px;height:78px;border-radius:50%;border:2px solid #c9a84c;box-shadow:0 0 0 6px rgba(201,168,76,.15),0 0 30px rgba(201,168,76,.4);margin:0 auto 14px;display:block}
+#aniversario .an-gracias{font-family:'Playfair Display',serif;font-style:italic;color:#f4dc8f;font-size:1.3rem;margin-top:16px}
+#aniversario .an-star{position:absolute;color:#f0d98a;opacity:.0;animation:anTwinkle 4s ease-in-out infinite;pointer-events:none}
+@keyframes anSpin{to{transform:rotate(360deg)}}
+@keyframes anShine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+@keyframes anTwinkle{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:.9;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){#aniversario .an-rays,#aniversario .an-num,#aniversario .an-star{animation:none}}
+</style>
+<section id="aniversario" aria-label="50 aniversario de la Delegación">
+  <div class="an-rays"></div><div class="an-glow"></div>
+  <span class="an-star" style="top:14%;left:12%;font-size:1.2rem;animation-delay:.3s">✦</span>
+  <span class="an-star" style="top:22%;right:14%;font-size:1.5rem;animation-delay:1.4s">✦</span>
+  <span class="an-star" style="bottom:18%;left:18%;font-size:.9rem;animation-delay:2.2s">✦</span>
+  <span class="an-star" style="bottom:26%;right:10%;font-size:1.1rem;animation-delay:3s">✦</span>
+  <div class="an-in">
+    <img class="an-logo" src="678464ad552d.jpg" alt="Apostolado Mundial de Fátima · Mallorca">
+    <div class="an-top">Aniversario de la Delegación</div>
+    <div class="an-orn"><span></span>✦<span></span></div>
+    <div class="an-num">50</div>
+    <div class="an-anos">AÑOS</div>
+    <h2>Más de medio siglo con María</h2>
+    <div class="an-years">1975 · 2027</div>
+    <p>Desde 1975, la Delegación de Mallorca del Apostolado Mundial de Fátima difunde en la isla el Mensaje que la Virgen confió a tres niños: oración, conversión y consagración a su Inmaculado Corazón, el camino que nos lleva a Jesús. <strong>Este año 2027 celebraremos nuestros 50 años.</strong></p>
+    <div class="an-gracias">¡Gracias, Madre!</div>
   </div>
 </section>
 
